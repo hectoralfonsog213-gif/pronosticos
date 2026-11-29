@@ -1,17 +1,17 @@
 {
   "mes": "2026-11",
-  "gastado": 420,
+  "gastado": 435,
   "ultimas": {
-    "americanfootball_nfl": "2026-11-26T22:41:41+00:00",
-    "soccer_mexico_ligamx": "2026-11-28T21:27:39+00:00",
+    "americanfootball_nfl": "2026-11-29T21:30:24+00:00",
+    "soccer_mexico_ligamx": "2026-11-29T21:30:24+00:00",
     "soccer_spain_la_liga": "2026-11-28T21:27:39+00:00",
     "soccer_italy_serie_a": "2026-11-28T21:27:39+00:00",
     "soccer_france_ligue_one": "2026-11-28T21:27:39+00:00",
     "soccer_usa_mls": "2026-11-28T21:27:39+00:00",
-    "soccer_argentina_primera_division": "2026-11-28T21:27:39+00:00",
-    "soccer_brazil_campeonato": "2026-11-28T21:27:39+00:00",
+    "soccer_argentina_primera_division": "2026-11-29T21:30:24+00:00",
+    "soccer_brazil_campeonato": "2026-11-29T21:30:24+00:00",
     "soccer_brazil_serie_b": "2026-11-28T21:27:39+00:00",
-    "soccer_chile_campeonato": "2026-11-28T21:27:39+00:00",
+    "soccer_chile_campeonato": "2026-11-29T21:30:24+00:00",
     "soccer_australia_aleague": "2026-11-27T22:25:33+00:00",
     "soccer_epl": "2026-11-28T21:27:39+00:00",
     "soccer_portugal_primeira_liga": "2026-11-27T22:25:33+00:00",
@@ -59,6 +59,7 @@
     "2026-11-25": 15,
     "2026-11-26": 12,
     "2026-11-27": 66,
-    "2026-11-28": 60
+    "2026-11-28": 60,
+    "2026-11-29": 15
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-28T21:27:39.529694+00:00",
+  "generado": "2026-11-29T21:30:24.436437+00:00",
   "resumen": {
     "n": 0,
     "ev_promedio": 0.0,
@@ -7,13 +7,34 @@
     "por_deporte": {}
   },
   "avisos": [
-    "7 liga(s) pospuestas por presupuesto (140 créditos para el resto del mes)",
-    "modelo futbol: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-11-28 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x7c9ab359f7a0>, 'Connection to api.clubelo.com timed out. (connect timeout=25)')) (sigue el detector de mercado)",
-    "créditos: 420/500 del mes (esta corrida gastó 60)"
+    "modelo futbol: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-11-29 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x7b3ee52b93d0>, 'Connection to api.clubelo.com timed out. (connect timeout=25)')) (sigue el detector de mercado)",
+    "créditos: 435/500 del mes (esta corrida gastó 15)"
   ],
-  "eventos": 40,
+  "eventos": 12,
   "jugadas": [],
   "movimientos": [],
   "arbitrajes": [],
-  "middles": []
+  "middles": [
+    {
+      "evento": "Cleveland Browns vs Las Vegas Raiders",
+      "liga": "NFL",
+      "inicio": "2026-11-30T01:20:00Z",
+      "mercado": "totals",
+      "ventana": "total entre 37.5 y 38.5",
+      "ancho": 1.0,
+      "pata_a": {
+        "seleccion": "Over +37.5",
+        "casa": "BetMGM",
+        "momio_dec": 1.91
+      },
+      "pata_b": {
+        "seleccion": "Under +38.5",
+        "casa": "FanDuel",
+        "momio_dec": 1.83
+      },
+      "ganancia": 0.87,
+      "perdida": -0.045,
+      "prob_necesaria": 0.0492
+    }
+  ]
 }
