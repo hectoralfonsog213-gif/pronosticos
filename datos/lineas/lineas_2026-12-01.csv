@@ -1,0 +1,620 @@
+ts,evento_id,evento,mercado,punto,casa,seleccion,decimal
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,MyBookie.ag,Coventry City,2.3900
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,MyBookie.ag,Ipswich Town,2.8700
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,MyBookie.ag,Draw,3.4200
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,Bovada,Coventry City,2.3500
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,Bovada,Ipswich Town,2.9500
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,Bovada,Draw,3.5000
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,FanDuel,Coventry City,2.3500
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,FanDuel,Ipswich Town,2.9500
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,FanDuel,Draw,3.5000
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,BetRivers,Coventry City,2.3500
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,BetRivers,Ipswich Town,2.8500
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,BetRivers,Draw,3.6000
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,DraftKings,Coventry City,2.3500
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,DraftKings,Ipswich Town,3.0000
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,DraftKings,Draw,3.5000
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,LowVig.ag,Coventry City,2.3800
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,LowVig.ag,Ipswich Town,3.0400
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,LowVig.ag,Draw,3.5000
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,BetOnline.ag,Coventry City,2.3800
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,BetOnline.ag,Ipswich Town,3.0400
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,BetOnline.ag,Draw,3.5000
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,BetUS,Coventry City,2.4000
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,BetUS,Ipswich Town,3.0000
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,h2h,,BetUS,Draw,3.5000
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,spreads,-0.5,MyBookie.ag,Coventry City -0.5,2.3200
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,spreads,0.5,MyBookie.ag,Ipswich Town +0.5,1.5700
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,spreads,-0.25,Bovada,Coventry City -0.25,2.0200
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,spreads,0.25,Bovada,Ipswich Town +0.25,1.8200
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,spreads,0.0,LowVig.ag,Coventry City +0,1.7100
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,spreads,0.0,LowVig.ag,Ipswich Town +0,2.1700
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,spreads,0.0,BetOnline.ag,Coventry City +0,1.7100
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,spreads,0.0,BetOnline.ag,Ipswich Town +0,2.1700
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,spreads,0.0,BetUS,Coventry City +0,1.7100
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,spreads,0.0,BetUS,Ipswich Town +0,2.2000
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,totals,2.5,MyBookie.ag,Over +2.5,1.6700
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,totals,2.5,MyBookie.ag,Under +2.5,2.1200
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,totals,3.0,Bovada,Over +3,2.1400
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,totals,3.0,Bovada,Under +3,1.7200
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,totals,2.5,BetRivers,Over +2.5,1.7200
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,totals,2.5,BetRivers,Under +2.5,2.1000
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,totals,3.0,LowVig.ag,Over +3,2.1100
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,totals,3.0,LowVig.ag,Under +3,1.7400
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,totals,3.0,BetOnline.ag,Over +3,2.1100
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,totals,3.0,BetOnline.ag,Under +3,1.7400
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,totals,2.5,BetMGM,Over +2.5,1.6500
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,totals,2.5,BetMGM,Under +2.5,2.1000
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,totals,3.0,BetUS,Over +3,2.1500
+2026-12-01T04:20:59+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City vs Ipswich Town,totals,3.0,BetUS,Under +3,1.7400
+2026-12-01T04:20:59+00:00,b5f465ecd8f5f2a7cdb74b729ab10b34,Holstein Kiel vs 1. FC Köln,h2h,,BetMGM,1. FC Köln,1.8000
+2026-12-01T04:20:59+00:00,b5f465ecd8f5f2a7cdb74b729ab10b34,Holstein Kiel vs 1. FC Köln,h2h,,BetMGM,Holstein Kiel,4.0000
+2026-12-01T04:20:59+00:00,b5f465ecd8f5f2a7cdb74b729ab10b34,Holstein Kiel vs 1. FC Köln,h2h,,BetMGM,Draw,4.0000
+2026-12-01T04:20:59+00:00,b5f465ecd8f5f2a7cdb74b729ab10b34,Holstein Kiel vs 1. FC Köln,totals,3.5,BetMGM,Over +3.5,2.3000
+2026-12-01T04:20:59+00:00,b5f465ecd8f5f2a7cdb74b729ab10b34,Holstein Kiel vs 1. FC Köln,totals,3.5,BetMGM,Under +3.5,1.5300
+2026-12-01T04:20:59+00:00,5501e3d975076b40a8346ad357f811bd,VfB Stuttgart vs Dynamo Dresden,h2h,,BetMGM,Dynamo Dresden,7.7500
+2026-12-01T04:20:59+00:00,5501e3d975076b40a8346ad357f811bd,VfB Stuttgart vs Dynamo Dresden,h2h,,BetMGM,VfB Stuttgart,1.2900
+2026-12-01T04:20:59+00:00,5501e3d975076b40a8346ad357f811bd,VfB Stuttgart vs Dynamo Dresden,h2h,,BetMGM,Draw,6.7500
+2026-12-01T04:20:59+00:00,5501e3d975076b40a8346ad357f811bd,VfB Stuttgart vs Dynamo Dresden,totals,3.5,BetMGM,Over +3.5,1.6200
+2026-12-01T04:20:59+00:00,5501e3d975076b40a8346ad357f811bd,VfB Stuttgart vs Dynamo Dresden,totals,3.5,BetMGM,Under +3.5,2.1000
+2026-12-01T04:20:59+00:00,e3cd8753068edfc9c469a3b3f6318a0f,Bayern Munich vs Hertha Berlin,h2h,,BetMGM,Bayern Munich,1.3100
+2026-12-01T04:20:59+00:00,e3cd8753068edfc9c469a3b3f6318a0f,Bayern Munich vs Hertha Berlin,h2h,,BetMGM,Hertha Berlin,7.7500
+2026-12-01T04:20:59+00:00,e3cd8753068edfc9c469a3b3f6318a0f,Bayern Munich vs Hertha Berlin,h2h,,BetMGM,Draw,6.5000
+2026-12-01T04:20:59+00:00,e3cd8753068edfc9c469a3b3f6318a0f,Bayern Munich vs Hertha Berlin,totals,3.5,BetMGM,Over +3.5,1.6700
+2026-12-01T04:20:59+00:00,e3cd8753068edfc9c469a3b3f6318a0f,Bayern Munich vs Hertha Berlin,totals,3.5,BetMGM,Under +3.5,2.0500
+2026-12-01T04:20:59+00:00,9231a872e0ad940d6ac62c6f54fcf5ca,Borussia Monchengladbach vs SV Darmstadt 98,h2h,,BetMGM,Borussia Monchengladbach,1.4800
+2026-12-01T04:20:59+00:00,9231a872e0ad940d6ac62c6f54fcf5ca,Borussia Monchengladbach vs SV Darmstadt 98,h2h,,BetMGM,SV Darmstadt 98,5.7500
+2026-12-01T04:20:59+00:00,9231a872e0ad940d6ac62c6f54fcf5ca,Borussia Monchengladbach vs SV Darmstadt 98,h2h,,BetMGM,Draw,4.8000
+2026-12-01T04:20:59+00:00,9231a872e0ad940d6ac62c6f54fcf5ca,Borussia Monchengladbach vs SV Darmstadt 98,totals,3.5,BetMGM,Over +3.5,2.0500
+2026-12-01T04:20:59+00:00,9231a872e0ad940d6ac62c6f54fcf5ca,Borussia Monchengladbach vs SV Darmstadt 98,totals,3.5,BetMGM,Under +3.5,1.6700
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,BetRivers,Accrington Stanley,2.1000
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,BetRivers,Crewe Alexandra,3.1000
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,BetRivers,Draw,3.2000
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,MyBookie.ag,Accrington Stanley,2.0500
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,MyBookie.ag,Crewe Alexandra,3.3800
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,MyBookie.ag,Draw,3.4000
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,DraftKings,Accrington Stanley,2.0500
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,DraftKings,Crewe Alexandra,3.5000
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,DraftKings,Draw,3.4500
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,Bovada,Accrington Stanley,2.0000
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,Bovada,Crewe Alexandra,3.4000
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,Bovada,Draw,3.3000
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,BetOnline.ag,Accrington Stanley,2.0400
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,BetOnline.ag,Crewe Alexandra,3.4500
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,BetOnline.ag,Draw,3.4000
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,LowVig.ag,Accrington Stanley,2.0400
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,LowVig.ag,Crewe Alexandra,3.4500
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,LowVig.ag,Draw,3.4000
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,FanDuel,Accrington Stanley,2.0500
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,FanDuel,Crewe Alexandra,3.5000
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,FanDuel,Draw,3.5000
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,BetUS,Accrington Stanley,1.9600
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,BetUS,Crewe Alexandra,3.6000
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,BetUS,Draw,3.5000
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,BetMGM,Accrington Stanley,2.0000
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,BetMGM,Crewe Alexandra,3.3000
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,h2h,,BetMGM,Draw,3.1000
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,totals,2.5,BetRivers,Over +2.5,1.8500
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,totals,2.5,BetRivers,Under +2.5,1.8300
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,totals,2.5,MyBookie.ag,Over +2.5,1.9100
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,totals,2.5,MyBookie.ag,Under +2.5,1.8000
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,totals,2.5,Bovada,Over +2.5,1.9300
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,totals,2.5,Bovada,Under +2.5,1.8200
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,totals,2.5,BetOnline.ag,Over +2.5,1.9300
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,totals,2.5,BetOnline.ag,Under +2.5,1.8100
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,totals,2.5,LowVig.ag,Over +2.5,1.9300
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,totals,2.5,LowVig.ag,Under +2.5,1.8100
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,totals,2.5,BetUS,Over +2.5,1.9500
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,totals,2.5,BetUS,Under +2.5,1.8000
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,totals,2.5,BetMGM,Over +2.5,1.9100
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,totals,2.5,BetMGM,Under +2.5,1.7700
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,spreads,-0.5,MyBookie.ag,Accrington Stanley -0.5,2.0100
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,spreads,0.5,MyBookie.ag,Crewe Alexandra +0.5,1.7100
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,spreads,-0.25,Bovada,Accrington Stanley -0.25,1.7700
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,spreads,0.25,Bovada,Crewe Alexandra +0.25,2.0000
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,spreads,-0.5,BetOnline.ag,Accrington Stanley -0.5,1.9900
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,spreads,0.5,BetOnline.ag,Crewe Alexandra +0.5,1.7700
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,spreads,-0.5,LowVig.ag,Accrington Stanley -0.5,1.9900
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,spreads,0.5,LowVig.ag,Crewe Alexandra +0.5,1.7700
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,spreads,-0.5,BetUS,Accrington Stanley -0.5,2.0000
+2026-12-01T04:20:59+00:00,82c8572825c5b9eeb3009483c3fd03f5,Accrington Stanley vs Crewe Alexandra,spreads,0.5,BetUS,Crewe Alexandra +0.5,1.7700
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,BetRivers,Barnet,1.5600
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,BetRivers,Rotherham United,4.7500
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,BetRivers,Draw,3.9000
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,MyBookie.ag,Barnet,1.6000
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,MyBookie.ag,Rotherham United,4.9000
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,MyBookie.ag,Draw,4.0000
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,DraftKings,Barnet,1.6200
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,DraftKings,Rotherham United,5.0000
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,DraftKings,Draw,4.2000
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,Bovada,Barnet,1.6000
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,Bovada,Rotherham United,4.8000
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,Bovada,Draw,3.9500
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,BetOnline.ag,Barnet,1.6300
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,BetOnline.ag,Rotherham United,4.7000
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,BetOnline.ag,Draw,4.0000
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,LowVig.ag,Barnet,1.6300
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,LowVig.ag,Rotherham United,4.7000
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,LowVig.ag,Draw,4.0000
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,FanDuel,Barnet,1.5900
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,FanDuel,Rotherham United,5.0000
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,FanDuel,Draw,4.2000
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,BetUS,Barnet,1.5600
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,BetUS,Rotherham United,5.0000
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,BetUS,Draw,3.9000
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,BetMGM,Barnet,1.5700
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,BetMGM,Rotherham United,4.5000
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,h2h,,BetMGM,Draw,3.8000
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,totals,2.5,BetRivers,Over +2.5,1.5600
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,totals,2.5,BetRivers,Under +2.5,2.2500
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,totals,2.5,MyBookie.ag,Over +2.5,1.6200
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,totals,2.5,MyBookie.ag,Under +2.5,2.1700
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,totals,3.0,Bovada,Over +3,2.1000
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,totals,3.0,Bovada,Under +3,1.6900
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,totals,2.75,BetOnline.ag,Over +2.75,1.8100
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,totals,2.75,BetOnline.ag,Under +2.75,1.9300
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,totals,2.75,LowVig.ag,Over +2.75,1.8100
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,totals,2.75,LowVig.ag,Under +2.75,1.9300
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,totals,2.75,BetUS,Over +2.75,1.8000
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,totals,2.75,BetUS,Under +2.75,1.9500
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,totals,2.5,BetMGM,Over +2.5,1.6200
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,totals,2.5,BetMGM,Under +2.5,2.1500
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,spreads,-0.5,MyBookie.ag,Barnet -0.5,1.5800
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,spreads,0.5,MyBookie.ag,Rotherham United +0.5,2.2300
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,spreads,-0.75,Bovada,Barnet -0.75,1.7600
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,spreads,0.75,Bovada,Rotherham United +0.75,2.0200
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,spreads,-0.75,BetOnline.ag,Barnet -0.75,1.7800
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,spreads,0.75,BetOnline.ag,Rotherham United +0.75,1.9900
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,spreads,-0.75,LowVig.ag,Barnet -0.75,1.7800
+2026-12-01T04:20:59+00:00,3a075967bef80a68a0eef9f48dc04911,Barnet vs Rotherham United,spreads,0.75,LowVig.ag,Rotherham United +0.75,1.9900
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,BetRivers,Bristol Rovers,2.8500
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,BetRivers,Oldham Athletic,2.3500
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,BetRivers,Draw,3.3500
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,MyBookie.ag,Bristol Rovers,2.7000
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,MyBookie.ag,Oldham Athletic,2.4100
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,MyBookie.ag,Draw,3.4000
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,DraftKings,Bristol Rovers,2.7000
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,DraftKings,Oldham Athletic,2.5000
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,DraftKings,Draw,3.4500
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,Bovada,Bristol Rovers,2.6500
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,Bovada,Oldham Athletic,2.4000
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,Bovada,Draw,3.4000
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,BetOnline.ag,Bristol Rovers,2.6800
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,BetOnline.ag,Oldham Athletic,2.5000
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,BetOnline.ag,Draw,3.3500
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,LowVig.ag,Bristol Rovers,2.6800
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,LowVig.ag,Oldham Athletic,2.5000
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,LowVig.ag,Draw,3.3500
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,FanDuel,Bristol Rovers,2.7000
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,FanDuel,Oldham Athletic,2.4000
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,FanDuel,Draw,3.5000
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,BetUS,Bristol Rovers,2.6500
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,BetUS,Oldham Athletic,2.4000
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,BetUS,Draw,3.4000
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,BetMGM,Bristol Rovers,2.5500
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,BetMGM,Oldham Athletic,2.4000
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,h2h,,BetMGM,Draw,3.2000
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,totals,2.5,BetRivers,Over +2.5,1.8200
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,totals,2.5,BetRivers,Under +2.5,1.8800
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,totals,2.5,MyBookie.ag,Over +2.5,1.8300
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,totals,2.5,MyBookie.ag,Under +2.5,1.8800
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,totals,2.5,Bovada,Over +2.5,1.8500
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,totals,2.5,Bovada,Under +2.5,1.8900
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,totals,2.5,BetOnline.ag,Over +2.5,1.8800
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,totals,2.5,BetOnline.ag,Under +2.5,1.8600
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,totals,2.5,LowVig.ag,Over +2.5,1.8800
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,totals,2.5,LowVig.ag,Under +2.5,1.8600
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,totals,2.5,BetUS,Over +2.5,1.8700
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,totals,2.5,BetUS,Under +2.5,1.8700
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,totals,2.5,BetMGM,Over +2.5,1.8300
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,totals,2.5,BetMGM,Under +2.5,1.8500
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,spreads,0.5,MyBookie.ag,Bristol Rovers +0.5,1.5300
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,spreads,-0.5,MyBookie.ag,Oldham Athletic -0.5,2.3500
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,spreads,0.0,Bovada,Bristol Rovers +0,1.9800
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,spreads,0.0,Bovada,Oldham Athletic +0,1.7800
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,spreads,0.0,BetOnline.ag,Bristol Rovers +0,1.9500
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,spreads,0.0,BetOnline.ag,Oldham Athletic +0,1.8100
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,spreads,0.0,LowVig.ag,Bristol Rovers +0,1.9500
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,spreads,0.0,LowVig.ag,Oldham Athletic +0,1.8100
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,spreads,0.0,BetUS,Bristol Rovers +0,1.9800
+2026-12-01T04:20:59+00:00,cc38ec86f6ade355e753b02cea9db172,Oldham Athletic vs Bristol Rovers,spreads,0.0,BetUS,Oldham Athletic +0,1.7800
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,BetRivers,Cheltenham Town,2.2000
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,BetRivers,Rochdale,3.0500
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,BetRivers,Draw,3.4500
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,MyBookie.ag,Cheltenham Town,2.1400
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,MyBookie.ag,Rochdale,3.1000
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,MyBookie.ag,Draw,3.4400
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,DraftKings,Cheltenham Town,2.1500
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,DraftKings,Rochdale,3.2000
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,DraftKings,Draw,3.6000
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,Bovada,Cheltenham Town,2.1000
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,Bovada,Rochdale,3.0500
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,Bovada,Draw,3.4500
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,BetUS,Cheltenham Town,2.1000
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,BetUS,Rochdale,3.0500
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,BetUS,Draw,3.4500
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,BetOnline.ag,Cheltenham Town,2.1400
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,BetOnline.ag,Rochdale,3.1000
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,BetOnline.ag,Draw,3.5000
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,LowVig.ag,Cheltenham Town,2.1400
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,LowVig.ag,Rochdale,3.1000
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,LowVig.ag,Draw,3.5000
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,FanDuel,Cheltenham Town,2.1500
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,FanDuel,Rochdale,3.1000
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,FanDuel,Draw,3.5000
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,BetMGM,Cheltenham Town,2.1000
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,BetMGM,Rochdale,2.9000
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,h2h,,BetMGM,Draw,3.3000
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,totals,2.5,BetRivers,Over +2.5,1.6700
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,totals,2.5,BetRivers,Under +2.5,2.0700
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,totals,2.5,MyBookie.ag,Over +2.5,1.7100
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,totals,2.5,MyBookie.ag,Under +2.5,2.0100
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,totals,2.5,Bovada,Over +2.5,1.7100
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,totals,2.5,Bovada,Under +2.5,2.0800
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,totals,2.5,BetUS,Over +2.5,1.7500
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,totals,2.5,BetUS,Under +2.5,2.0300
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,totals,2.75,BetOnline.ag,Over +2.75,1.9000
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,totals,2.75,BetOnline.ag,Under +2.75,1.8400
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,totals,2.75,LowVig.ag,Over +2.75,1.9000
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,totals,2.75,LowVig.ag,Under +2.75,1.8400
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,totals,2.5,BetMGM,Over +2.5,1.6900
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,totals,2.5,BetMGM,Under +2.5,2.0000
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,spreads,-0.5,MyBookie.ag,Cheltenham Town -0.5,2.1000
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,spreads,0.5,MyBookie.ag,Rochdale +0.5,1.6600
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,spreads,-0.25,Bovada,Cheltenham Town -0.25,1.8300
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,spreads,0.25,Bovada,Rochdale +0.25,1.9100
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,spreads,-0.25,BetOnline.ag,Cheltenham Town -0.25,1.8400
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,spreads,0.25,BetOnline.ag,Rochdale +0.25,1.9200
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,spreads,-0.25,LowVig.ag,Cheltenham Town -0.25,1.8400
+2026-12-01T04:20:59+00:00,fd4d90553f6b964bd24add9d0cf483fc,Cheltenham Town vs Rochdale,spreads,0.25,LowVig.ag,Rochdale +0.25,1.9200
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,BetRivers,Chesterfield FC,1.5300
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,BetRivers,Exeter City,5.1000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,BetRivers,Draw,3.9000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,MyBookie.ag,Chesterfield FC,1.5300
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,MyBookie.ag,Exeter City,5.5000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,MyBookie.ag,Draw,4.1000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,DraftKings,Chesterfield FC,1.5700
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,DraftKings,Exeter City,5.5000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,DraftKings,Draw,4.1000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,Bovada,Chesterfield FC,1.5400
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,Bovada,Exeter City,5.2000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,Bovada,Draw,4.0000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,BetUS,Chesterfield FC,1.5400
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,BetUS,Exeter City,5.2000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,BetUS,Draw,4.0000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,BetOnline.ag,Chesterfield FC,1.5500
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,BetOnline.ag,Exeter City,5.5000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,BetOnline.ag,Draw,4.0000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,LowVig.ag,Chesterfield FC,1.5500
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,LowVig.ag,Exeter City,5.5000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,LowVig.ag,Draw,4.0000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,FanDuel,Chesterfield FC,1.5300
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,FanDuel,Exeter City,5.6000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,FanDuel,Draw,4.2000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,BetMGM,Chesterfield FC,1.5000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,BetMGM,Exeter City,5.0000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,h2h,,BetMGM,Draw,3.8000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,totals,2.5,BetRivers,Over +2.5,1.6500
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,totals,2.5,BetRivers,Under +2.5,2.1000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,totals,2.5,MyBookie.ag,Over +2.5,1.7600
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,totals,2.5,MyBookie.ag,Under +2.5,1.9400
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,totals,2.5,Bovada,Over +2.5,1.7700
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,totals,2.5,Bovada,Under +2.5,2.0000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,totals,2.5,BetUS,Over +2.5,1.7700
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,totals,2.5,BetUS,Under +2.5,2.0000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,totals,2.5,BetOnline.ag,Over +2.5,1.8000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,totals,2.5,BetOnline.ag,Under +2.5,1.9400
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,totals,2.5,LowVig.ag,Over +2.5,1.8000
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,totals,2.5,LowVig.ag,Under +2.5,1.9400
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,totals,2.5,BetMGM,Over +2.5,1.7400
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,totals,2.5,BetMGM,Under +2.5,1.9500
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,spreads,-0.5,MyBookie.ag,Chesterfield FC -0.5,1.5200
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,spreads,0.5,MyBookie.ag,Exeter City +0.5,2.3700
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,spreads,-1.0,Bovada,Chesterfield FC -1,1.8900
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,spreads,1.0,Bovada,Exeter City +1,1.8500
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,spreads,-1.0,BetUS,Chesterfield FC -1,1.8900
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,spreads,1.0,BetUS,Exeter City +1,1.8500
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,spreads,-1.0,BetOnline.ag,Chesterfield FC -1,1.9300
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,spreads,1.0,BetOnline.ag,Exeter City +1,1.8300
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,spreads,-1.0,LowVig.ag,Chesterfield FC -1,1.9300
+2026-12-01T04:20:59+00:00,54d87abea38a6f3f39c37a4a08a7c714,Chesterfield FC vs Exeter City,spreads,1.0,LowVig.ag,Exeter City +1,1.8300
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,BetRivers,Colchester United,5.2500
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,BetRivers,Grimsby Town,1.5000
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,BetRivers,Draw,4.0000
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,MyBookie.ag,Colchester United,5.6000
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,MyBookie.ag,Grimsby Town,1.4900
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,MyBookie.ag,Draw,4.4000
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,DraftKings,Colchester United,6.0000
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,DraftKings,Grimsby Town,1.4900
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,DraftKings,Draw,4.6000
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,Bovada,Colchester United,5.4000
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,Bovada,Grimsby Town,1.4900
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,Bovada,Draw,4.3000
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,BetOnline.ag,Colchester United,5.8000
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,BetOnline.ag,Grimsby Town,1.4600
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,BetOnline.ag,Draw,4.5000
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,LowVig.ag,Colchester United,5.8000
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,LowVig.ag,Grimsby Town,1.4600
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,LowVig.ag,Draw,4.5000
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,FanDuel,Colchester United,5.9000
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,FanDuel,Grimsby Town,1.4800
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,FanDuel,Draw,4.6000
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,BetUS,Colchester United,5.4000
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,BetUS,Grimsby Town,1.4900
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,BetUS,Draw,4.3000
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,BetMGM,Colchester United,5.2500
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,BetMGM,Grimsby Town,1.4800
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,h2h,,BetMGM,Draw,4.1000
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,totals,2.5,BetRivers,Over +2.5,1.6000
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,totals,2.5,BetRivers,Under +2.5,2.1800
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,totals,2.5,MyBookie.ag,Over +2.5,1.5700
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,totals,2.5,MyBookie.ag,Under +2.5,2.2500
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,totals,3.0,Bovada,Over +3,1.9100
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,totals,3.0,Bovada,Under +3,1.8300
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,totals,3.0,BetOnline.ag,Over +3,1.9100
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,totals,3.0,BetOnline.ag,Under +3,1.8300
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,totals,3.0,LowVig.ag,Over +3,1.9100
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,totals,3.0,LowVig.ag,Under +3,1.8300
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,totals,3.0,BetUS,Over +3,1.9500
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,totals,3.0,BetUS,Under +3,1.8000
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,totals,2.5,BetMGM,Over +2.5,1.5700
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,totals,2.5,BetMGM,Under +2.5,2.2500
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,spreads,1.5,MyBookie.ag,Colchester United +1.5,1.5700
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,spreads,-1.5,MyBookie.ag,Grimsby Town -1.5,2.2500
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,spreads,1.0,Bovada,Colchester United +1,2.0000
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,spreads,-1.0,Bovada,Grimsby Town -1,1.7700
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,spreads,1.0,BetOnline.ag,Colchester United +1,2.0100
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,spreads,-1.0,BetOnline.ag,Grimsby Town -1,1.7500
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,spreads,1.0,LowVig.ag,Colchester United +1,2.0100
+2026-12-01T04:20:59+00:00,b02e50a2b42a908621fe036761fe4736,Grimsby Town vs Colchester United,spreads,-1.0,LowVig.ag,Grimsby Town -1,1.7500
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,BetRivers,Crawley Town,3.4000
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,BetRivers,Port Vale,1.9600
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,BetRivers,Draw,3.3000
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,MyBookie.ag,Crawley Town,3.5000
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,MyBookie.ag,Port Vale,2.0000
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,MyBookie.ag,Draw,3.4000
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,DraftKings,Crawley Town,3.6000
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,DraftKings,Port Vale,2.0000
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,DraftKings,Draw,3.5000
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,Bovada,Crawley Town,3.5000
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,Bovada,Port Vale,1.9500
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,Bovada,Draw,3.4000
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,BetOnline.ag,Crawley Town,3.4500
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,BetOnline.ag,Port Vale,2.0400
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,BetOnline.ag,Draw,3.4000
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,LowVig.ag,Crawley Town,3.4500
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,LowVig.ag,Port Vale,2.0400
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,LowVig.ag,Draw,3.4000
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,FanDuel,Crawley Town,3.6000
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,FanDuel,Port Vale,2.0000
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,FanDuel,Draw,3.5000
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,BetUS,Crawley Town,3.5000
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,BetUS,Port Vale,1.9500
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,BetUS,Draw,3.4000
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,BetMGM,Crawley Town,3.4000
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,BetMGM,Port Vale,1.9300
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,h2h,,BetMGM,Draw,3.2000
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,totals,2.5,BetRivers,Over +2.5,1.8500
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,totals,2.5,BetRivers,Under +2.5,1.8300
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,totals,2.5,MyBookie.ag,Over +2.5,1.8200
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,totals,2.5,MyBookie.ag,Under +2.5,1.8800
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,totals,2.5,Bovada,Over +2.5,1.8300
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,totals,2.5,Bovada,Under +2.5,1.9100
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,totals,2.5,BetOnline.ag,Over +2.5,1.8300
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,totals,2.5,BetOnline.ag,Under +2.5,1.9100
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,totals,2.5,LowVig.ag,Over +2.5,1.8300
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,totals,2.5,LowVig.ag,Under +2.5,1.9100
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,totals,2.5,BetUS,Over +2.5,1.8300
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,totals,2.5,BetUS,Under +2.5,1.9100
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,totals,2.5,BetMGM,Over +2.5,1.8000
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,totals,2.5,BetMGM,Under +2.5,1.8900
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,spreads,0.5,MyBookie.ag,Crawley Town +0.5,1.7500
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,spreads,-0.5,MyBookie.ag,Port Vale -0.5,1.9600
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,spreads,0.5,Bovada,Crawley Town +0.5,1.7800
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,spreads,-0.5,Bovada,Port Vale -0.5,1.9800
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,spreads,0.5,BetOnline.ag,Crawley Town +0.5,1.7700
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,spreads,-0.5,BetOnline.ag,Port Vale -0.5,1.9900
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,spreads,0.5,LowVig.ag,Crawley Town +0.5,1.7700
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,spreads,-0.5,LowVig.ag,Port Vale -0.5,1.9900
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,spreads,0.5,BetUS,Crawley Town +0.5,1.7800
+2026-12-01T04:20:59+00:00,3f5f0b80afbd5b57d895cb178d88ec65,Crawley Town vs Port Vale,spreads,-0.5,BetUS,Port Vale -0.5,1.9800
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,BetRivers,Fleetwood Town,2.8000
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,BetRivers,Northampton Town,2.4300
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,BetRivers,Draw,3.3000
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,MyBookie.ag,Fleetwood Town,2.6800
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,MyBookie.ag,Northampton Town,2.5300
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,MyBookie.ag,Draw,3.2000
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,DraftKings,Fleetwood Town,2.7000
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,DraftKings,Northampton Town,2.6500
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,DraftKings,Draw,3.2500
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,Bovada,Fleetwood Town,2.6000
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,Bovada,Northampton Town,2.5500
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,Bovada,Draw,3.2000
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,BetUS,Fleetwood Town,2.6000
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,BetUS,Northampton Town,2.5500
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,BetUS,Draw,3.2000
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,BetOnline.ag,Fleetwood Town,2.6600
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,BetOnline.ag,Northampton Town,2.6400
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,BetOnline.ag,Draw,3.2000
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,LowVig.ag,Fleetwood Town,2.6600
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,LowVig.ag,Northampton Town,2.6400
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,LowVig.ag,Draw,3.2000
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,FanDuel,Fleetwood Town,2.6500
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,FanDuel,Northampton Town,2.6000
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,FanDuel,Draw,3.3000
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,BetMGM,Fleetwood Town,2.5500
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,BetMGM,Northampton Town,2.5000
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,h2h,,BetMGM,Draw,3.0000
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,totals,2.5,BetRivers,Over +2.5,1.9200
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,totals,2.5,BetRivers,Under +2.5,1.7900
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,totals,2.5,MyBookie.ag,Over +2.5,2.0500
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,totals,2.5,MyBookie.ag,Under +2.5,1.6900
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,totals,2.5,Bovada,Over +2.5,2.0500
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,totals,2.5,Bovada,Under +2.5,1.7400
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,totals,2.5,BetUS,Over +2.5,2.0500
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,totals,2.5,BetUS,Under +2.5,1.7400
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,totals,2.25,BetOnline.ag,Over +2.25,1.8000
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,totals,2.25,BetOnline.ag,Under +2.25,1.9400
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,totals,2.25,LowVig.ag,Over +2.25,1.8000
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,totals,2.25,LowVig.ag,Under +2.25,1.9400
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,totals,2.5,BetMGM,Over +2.5,2.0500
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,totals,2.5,BetMGM,Under +2.5,1.6700
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,spreads,0.5,MyBookie.ag,Fleetwood Town +0.5,1.4900
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,spreads,-0.5,MyBookie.ag,Northampton Town -0.5,2.4500
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,spreads,0.0,Bovada,Fleetwood Town +0,1.8500
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,spreads,0.0,Bovada,Northampton Town +0,1.8900
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,spreads,0.0,BetUS,Fleetwood Town +0,1.9000
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,spreads,0.0,BetUS,Northampton Town +0,1.8700
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,spreads,0.0,BetOnline.ag,Fleetwood Town +0,1.8900
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,spreads,0.0,BetOnline.ag,Northampton Town +0,1.8600
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,spreads,0.0,LowVig.ag,Fleetwood Town +0,1.8900
+2026-12-01T04:20:59+00:00,65782fd722b1baa782b0a2a140d3a81a,Northampton Town vs Fleetwood Town,spreads,0.0,LowVig.ag,Northampton Town +0,1.8600
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,BetRivers,Gillingham,2.0200
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,BetRivers,Swindon Town,3.2500
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,BetRivers,Draw,3.3000
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,MyBookie.ag,Gillingham,1.9400
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,MyBookie.ag,Swindon Town,3.6000
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,MyBookie.ag,Draw,3.4800
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,DraftKings,Gillingham,1.9500
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,DraftKings,Swindon Town,3.7000
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,DraftKings,Draw,3.6500
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,Bovada,Gillingham,1.9100
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,Bovada,Swindon Town,3.6000
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,Bovada,Draw,3.5000
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,BetOnline.ag,Gillingham,1.9400
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,BetOnline.ag,Swindon Town,3.7500
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,BetOnline.ag,Draw,3.5000
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,LowVig.ag,Gillingham,1.9400
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,LowVig.ag,Swindon Town,3.7500
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,LowVig.ag,Draw,3.5000
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,FanDuel,Gillingham,1.9100
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,FanDuel,Swindon Town,3.7000
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,FanDuel,Draw,3.6000
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,BetUS,Gillingham,1.9100
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,BetUS,Swindon Town,3.6000
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,BetUS,Draw,3.5000
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,BetMGM,Gillingham,1.8900
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,BetMGM,Swindon Town,3.4000
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,h2h,,BetMGM,Draw,3.3000
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,totals,2.5,BetRivers,Over +2.5,1.7500
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,totals,2.5,BetRivers,Under +2.5,1.9500
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,totals,2.5,MyBookie.ag,Over +2.5,1.7100
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,totals,2.5,MyBookie.ag,Under +2.5,2.0200
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,totals,2.5,Bovada,Over +2.5,1.7100
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,totals,2.5,Bovada,Under +2.5,2.0800
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,totals,2.75,BetOnline.ag,Over +2.75,1.9200
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,totals,2.75,BetOnline.ag,Under +2.75,1.8300
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,totals,2.75,LowVig.ag,Over +2.75,1.9200
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,totals,2.75,LowVig.ag,Under +2.75,1.8300
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,totals,2.75,BetUS,Over +2.75,1.9100
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,totals,2.75,BetUS,Under +2.75,1.8300
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,totals,2.5,BetMGM,Over +2.5,1.6900
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,totals,2.5,BetMGM,Under +2.5,2.0000
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,spreads,-0.5,MyBookie.ag,Gillingham -0.5,1.9100
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,spreads,0.5,MyBookie.ag,Swindon Town +0.5,1.7900
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,spreads,-0.5,Bovada,Gillingham -0.5,1.9300
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,spreads,0.5,Bovada,Swindon Town +0.5,1.8200
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,spreads,-0.5,BetOnline.ag,Gillingham -0.5,1.9000
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,spreads,0.5,BetOnline.ag,Swindon Town +0.5,1.8500
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,spreads,-0.5,LowVig.ag,Gillingham -0.5,1.9000
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,spreads,0.5,LowVig.ag,Swindon Town +0.5,1.8500
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,spreads,-0.5,BetUS,Gillingham -0.5,1.8700
+2026-12-01T04:20:59+00:00,ba01998fc658ddab9da1d3c01e60326c,Gillingham vs Swindon Town,spreads,0.5,BetUS,Swindon Town +0.5,1.9000
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,BetRivers,Newport County,2.4800
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,BetRivers,Walsall,2.7000
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,BetRivers,Draw,3.3500
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,MyBookie.ag,Newport County,2.3000
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,MyBookie.ag,Walsall,2.8300
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,MyBookie.ag,Draw,3.4400
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,DraftKings,Newport County,2.3500
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,DraftKings,Walsall,2.8500
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,DraftKings,Draw,3.6000
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,Bovada,Newport County,2.3000
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,Bovada,Walsall,2.8000
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,Bovada,Draw,3.4000
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,BetOnline.ag,Newport County,2.3400
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,BetOnline.ag,Walsall,2.8200
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,BetOnline.ag,Draw,3.4500
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,LowVig.ag,Newport County,2.3400
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,LowVig.ag,Walsall,2.8200
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,LowVig.ag,Draw,3.4500
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,FanDuel,Newport County,2.3000
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,FanDuel,Walsall,2.8500
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,FanDuel,Draw,3.5000
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,BetUS,Newport County,2.2500
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,BetUS,Walsall,2.8000
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,BetUS,Draw,3.4000
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,BetMGM,Newport County,2.2500
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,BetMGM,Walsall,2.7000
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,h2h,,BetMGM,Draw,3.2500
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,totals,2.5,BetRivers,Over +2.5,1.7900
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,totals,2.5,BetRivers,Under +2.5,1.9100
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,totals,2.5,MyBookie.ag,Over +2.5,1.7400
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,totals,2.5,MyBookie.ag,Under +2.5,1.9900
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,totals,2.5,Bovada,Over +2.5,1.7700
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,totals,2.5,Bovada,Under +2.5,2.0000
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,totals,2.75,BetOnline.ag,Over +2.75,1.9500
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,totals,2.75,BetOnline.ag,Under +2.75,1.7900
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,totals,2.75,LowVig.ag,Over +2.75,1.9500
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,totals,2.75,LowVig.ag,Under +2.75,1.7900
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,totals,2.75,BetUS,Over +2.75,1.9500
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,totals,2.75,BetUS,Under +2.75,1.8000
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,totals,2.5,BetMGM,Over +2.5,1.7100
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,totals,2.5,BetMGM,Under +2.5,1.9800
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,spreads,-0.5,MyBookie.ag,Newport County -0.5,2.2400
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,spreads,0.5,MyBookie.ag,Walsall +0.5,1.5800
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,spreads,-0.25,Bovada,Newport County -0.25,2.0500
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,spreads,0.25,Bovada,Walsall +0.25,1.7400
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,spreads,-0.25,BetOnline.ag,Newport County -0.25,1.9900
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,spreads,0.25,BetOnline.ag,Walsall +0.25,1.7700
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,spreads,-0.25,LowVig.ag,Newport County -0.25,1.9900
+2026-12-01T04:20:59+00:00,5c43ff4dfe70b519055eabc226dfd804,Newport County vs Walsall,spreads,0.25,LowVig.ag,Walsall +0.25,1.7700
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,BetRivers,Shrewsbury Town,4.3500
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,BetRivers,York City,1.6600
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,BetRivers,Draw,3.6500
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,MyBookie.ag,Shrewsbury Town,4.2000
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,MyBookie.ag,York City,1.7500
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,MyBookie.ag,Draw,3.7000
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,DraftKings,Shrewsbury Town,4.3000
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,DraftKings,York City,1.7700
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,DraftKings,Draw,3.8000
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,Bovada,Shrewsbury Town,4.0000
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,Bovada,York City,1.7600
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,Bovada,Draw,3.7000
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,BetOnline.ag,Shrewsbury Town,4.3000
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,BetOnline.ag,York City,1.7600
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,BetOnline.ag,Draw,3.7000
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,LowVig.ag,Shrewsbury Town,4.3000
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,LowVig.ag,York City,1.7600
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,LowVig.ag,Draw,3.7000
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,FanDuel,Shrewsbury Town,4.3000
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,FanDuel,York City,1.7100
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,FanDuel,Draw,3.8000
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,BetUS,Shrewsbury Town,4.3300
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,BetUS,York City,1.7100
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,BetUS,Draw,3.6000
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,BetMGM,Shrewsbury Town,3.8000
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,BetMGM,York City,1.7400
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,h2h,,BetMGM,Draw,3.5000
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,totals,2.5,BetRivers,Over +2.5,1.7000
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,totals,2.5,BetRivers,Under +2.5,2.0200
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,totals,2.5,MyBookie.ag,Over +2.5,1.7700
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,totals,2.5,MyBookie.ag,Under +2.5,1.9400
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,totals,2.5,Bovada,Over +2.5,1.7800
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,totals,2.5,Bovada,Under +2.5,1.9800
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,totals,2.5,BetOnline.ag,Over +2.5,1.7800
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,totals,2.5,BetOnline.ag,Under +2.5,1.9600
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,totals,2.5,LowVig.ag,Over +2.5,1.7800
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,totals,2.5,LowVig.ag,Under +2.5,1.9600
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,totals,2.5,BetUS,Over +2.5,1.7700
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,totals,2.5,BetUS,Under +2.5,2.0000
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,totals,2.5,BetMGM,Over +2.5,1.7700
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,totals,2.5,BetMGM,Under +2.5,1.9100
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,spreads,0.5,MyBookie.ag,Shrewsbury Town +0.5,1.9900
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,spreads,-0.5,MyBookie.ag,York City -0.5,1.7400
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,spreads,0.75,Bovada,Shrewsbury Town +0.75,1.8200
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,spreads,-0.75,Bovada,York City -0.75,1.9300
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,spreads,0.75,BetOnline.ag,Shrewsbury Town +0.75,1.8000
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,spreads,-0.75,BetOnline.ag,York City -0.75,1.9600
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,spreads,0.75,LowVig.ag,Shrewsbury Town +0.75,1.8000
+2026-12-01T04:20:59+00:00,34bdfd6bd6ee37f62b90e1798192958a,York City vs Shrewsbury Town,spreads,-0.75,LowVig.ag,York City -0.75,1.9600
