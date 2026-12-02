@@ -1,1 +1,21 @@
-{}
+{
+  "Real Sociedad vs Real Madrid|Ganador|Real Madrid|BetMGM": {
+    "visto": "2026-12-02T12:04:38+00:00",
+    "deporte": "futbol",
+    "liga": "La Liga - Spain",
+    "evento": "Real Sociedad vs Real Madrid",
+    "inicio": "2026-12-02T18:00:00Z",
+    "mercado": "Ganador",
+    "seleccion": "Real Madrid",
+    "casa": "BetMGM",
+    "momio_dec": 1.48,
+    "p_justa": 0.6922692208671632,
+    "p_modelo": null,
+    "ev": 0.024558446883401697,
+    "ev_modelo": null,
+    "stake": 0.012790857751771717,
+    "n_casas": 6,
+    "fuente": "mercado",
+    "ev_minimo": 0.02
+  }
+}

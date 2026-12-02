@@ -1,0 +1,1352 @@
+ts,evento_id,evento,mercado,punto,casa,seleccion,decimal
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,h2h,,FanDuel,Cruz Azul,3.1000
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,h2h,,FanDuel,Toluca,2.1000
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,h2h,,FanDuel,Draw,3.7000
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,h2h,,BetRivers,Cruz Azul,3.2000
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,h2h,,BetRivers,Toluca,2.0000
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,h2h,,BetRivers,Draw,3.6500
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,h2h,,LowVig.ag,Cruz Azul,3.1400
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,h2h,,LowVig.ag,Toluca,2.1600
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,h2h,,LowVig.ag,Draw,3.9300
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,h2h,,BetOnline.ag,Cruz Azul,3.1400
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,h2h,,BetOnline.ag,Toluca,2.1600
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,h2h,,BetOnline.ag,Draw,3.9300
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,h2h,,DraftKings,Cruz Azul,3.1000
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,h2h,,DraftKings,Toluca,2.1000
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,h2h,,DraftKings,Draw,3.8000
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,h2h,,BetMGM,Cruz Azul,3.1000
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,h2h,,BetMGM,Toluca,2.1000
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,h2h,,BetMGM,Draw,3.6000
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,totals,3.5,BetRivers,Over +3.5,2.2300
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,totals,3.5,BetRivers,Under +3.5,1.5700
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,totals,3.0,LowVig.ag,Over +3,1.8300
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,totals,3.0,LowVig.ag,Under +3,1.9300
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,totals,3.0,BetOnline.ag,Over +3,1.8300
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,totals,3.0,BetOnline.ag,Under +3,1.9300
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,totals,3.5,BetMGM,Over +3.5,2.2500
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,totals,3.5,BetMGM,Under +3.5,1.5400
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,spreads,0.5,LowVig.ag,Cruz Azul +0.5,1.6900
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,spreads,-0.5,LowVig.ag,Toluca -0.5,2.1600
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,spreads,0.5,BetOnline.ag,Cruz Azul +0.5,1.6900
+2026-12-02T12:04:38+00:00,6faaa0ef79c0f190b583f11f7df6181b,Toluca vs Cruz Azul,spreads,-0.5,BetOnline.ag,Toluca -0.5,2.1600
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,h2h,,MyBookie.ag,Chelsea,1.6300
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,h2h,,MyBookie.ag,Crystal Palace,4.7000
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,h2h,,MyBookie.ag,Draw,4.3000
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,h2h,,FanDuel,Chelsea,1.6200
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,h2h,,FanDuel,Crystal Palace,5.0000
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,h2h,,FanDuel,Draw,4.4000
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,h2h,,Bovada,Chelsea,1.6600
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,h2h,,Bovada,Crystal Palace,4.8000
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,h2h,,Bovada,Draw,4.3000
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,h2h,,BetRivers,Chelsea,1.6000
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,h2h,,BetRivers,Crystal Palace,4.8000
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,h2h,,BetRivers,Draw,4.6000
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,h2h,,DraftKings,Chelsea,1.6500
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,h2h,,DraftKings,Crystal Palace,4.8000
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,h2h,,DraftKings,Draw,4.3000
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,h2h,,BetUS,Chelsea,1.6500
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,h2h,,BetUS,Crystal Palace,5.0500
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,h2h,,BetUS,Draw,4.4000
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,spreads,-0.5,MyBookie.ag,Chelsea -0.5,1.6100
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,spreads,0.5,MyBookie.ag,Crystal Palace +0.5,2.2300
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,spreads,-1.0,Bovada,Chelsea -1,2.0000
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,spreads,1.0,Bovada,Crystal Palace +1,1.8300
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,spreads,-0.75,BetOnline.ag,Chelsea -0.75,1.7700
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,spreads,0.75,BetOnline.ag,Crystal Palace +0.75,2.1200
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,spreads,-0.75,LowVig.ag,Chelsea -0.75,1.7700
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,spreads,0.75,LowVig.ag,Crystal Palace +0.75,2.1200
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,spreads,-1.0,BetUS,Chelsea -1,2.0500
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,spreads,1.0,BetUS,Crystal Palace +1,1.8000
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,totals,3.5,MyBookie.ag,Over +3.5,2.2800
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,totals,3.5,MyBookie.ag,Under +3.5,1.5800
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,totals,3.5,BetMGM,Over +3.5,2.2500
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,totals,3.5,BetMGM,Under +3.5,1.5700
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,totals,3.0,Bovada,Over +3,1.8000
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,totals,3.0,Bovada,Under +3,2.0500
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,totals,3.5,BetRivers,Over +3.5,2.2300
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,totals,3.5,BetRivers,Under +3.5,1.6400
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,totals,3.25,BetOnline.ag,Over +3.25,2.1100
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,totals,3.25,BetOnline.ag,Under +3.25,1.7600
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,totals,3.25,LowVig.ag,Over +3.25,2.1100
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,totals,3.25,LowVig.ag,Under +3.25,1.7600
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,totals,3.0,BetUS,Over +3,1.8000
+2026-12-02T12:04:38+00:00,836ad618789e171f7357649ce8e62b49,Chelsea vs Crystal Palace,totals,3.0,BetUS,Under +3,2.0500
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,h2h,,MyBookie.ag,Hull City,3.9500
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,h2h,,MyBookie.ag,Nottingham Forest,1.9400
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,h2h,,MyBookie.ag,Draw,3.4200
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,h2h,,FanDuel,Hull City,4.0000
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,h2h,,FanDuel,Nottingham Forest,1.9500
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,h2h,,FanDuel,Draw,3.5000
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,h2h,,Bovada,Hull City,4.0000
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,h2h,,Bovada,Nottingham Forest,1.9500
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,h2h,,Bovada,Draw,3.5000
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,h2h,,BetRivers,Hull City,3.9500
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,h2h,,BetRivers,Nottingham Forest,1.9300
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,h2h,,BetRivers,Draw,3.5500
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,h2h,,DraftKings,Hull City,4.0000
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,h2h,,DraftKings,Nottingham Forest,1.9500
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,h2h,,DraftKings,Draw,3.5000
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,h2h,,BetUS,Hull City,3.9800
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,h2h,,BetUS,Nottingham Forest,1.9100
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,h2h,,BetUS,Draw,3.6100
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,spreads,0.5,MyBookie.ag,Hull City +0.5,1.8300
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,spreads,-0.5,MyBookie.ag,Nottingham Forest -0.5,1.9100
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,spreads,0.5,Bovada,Hull City +0.5,1.8700
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,spreads,-0.5,Bovada,Nottingham Forest -0.5,1.9500
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,spreads,0.25,BetOnline.ag,Hull City +0.25,2.2000
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,spreads,-0.25,BetOnline.ag,Nottingham Forest -0.25,1.7100
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,spreads,0.25,LowVig.ag,Hull City +0.25,2.2000
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,spreads,-0.25,LowVig.ag,Nottingham Forest -0.25,1.7100
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,spreads,0.5,BetUS,Hull City +0.5,1.9100
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,spreads,-0.5,BetUS,Nottingham Forest -0.5,1.9100
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,totals,2.5,MyBookie.ag,Over +2.5,2.0200
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,totals,2.5,MyBookie.ag,Under +2.5,1.7400
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,totals,2.5,BetMGM,Over +2.5,2.0000
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,totals,2.5,BetMGM,Under +2.5,1.7100
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,totals,2.5,Bovada,Over +2.5,2.0500
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,totals,2.5,Bovada,Under +2.5,1.8000
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,totals,2.5,BetRivers,Over +2.5,1.9100
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,totals,2.5,BetRivers,Under +2.5,1.8700
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,totals,2.25,BetOnline.ag,Over +2.25,1.8300
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,totals,2.25,BetOnline.ag,Under +2.25,2.0200
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,totals,2.25,LowVig.ag,Over +2.25,1.8300
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,totals,2.25,LowVig.ag,Under +2.25,2.0200
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,totals,2.5,BetUS,Over +2.5,2.0500
+2026-12-02T12:04:38+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City vs Nottingham Forest,totals,2.5,BetUS,Under +2.5,1.8000
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,totals,2.5,BetMGM,Over +2.5,1.6100
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,totals,2.5,BetMGM,Under +2.5,2.1500
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,totals,2.5,MyBookie.ag,Over +2.5,1.6400
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,totals,2.5,MyBookie.ag,Under +2.5,2.1700
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,totals,3.0,Bovada,Over +3,2.0800
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,totals,3.0,Bovada,Under +3,1.7800
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,totals,2.5,BetRivers,Over +2.5,1.6200
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,totals,2.5,BetRivers,Under +2.5,2.2800
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,totals,2.75,BetOnline.ag,Over +2.75,1.8000
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,totals,2.75,BetOnline.ag,Under +2.75,2.0600
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,totals,2.75,LowVig.ag,Over +2.75,1.8000
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,totals,2.75,LowVig.ag,Under +2.75,2.0600
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,totals,3.0,BetUS,Over +3,2.0500
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,totals,3.0,BetUS,Under +3,1.8000
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,h2h,,FanDuel,Leeds United,4.8000
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,h2h,,FanDuel,Manchester City,1.6700
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,h2h,,FanDuel,Draw,4.1000
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,h2h,,MyBookie.ag,Leeds United,4.7000
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,h2h,,MyBookie.ag,Manchester City,1.6800
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,h2h,,MyBookie.ag,Draw,4.0000
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,h2h,,Bovada,Leeds United,4.6000
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,h2h,,Bovada,Manchester City,1.7200
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,h2h,,Bovada,Draw,4.0000
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,h2h,,BetRivers,Leeds United,5.1000
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,h2h,,BetRivers,Manchester City,1.6300
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,h2h,,BetRivers,Draw,4.2000
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,h2h,,DraftKings,Leeds United,4.7000
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,h2h,,DraftKings,Manchester City,1.6900
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,h2h,,DraftKings,Draw,4.1000
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,spreads,0.5,MyBookie.ag,Leeds United +0.5,2.1500
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,spreads,-0.5,MyBookie.ag,Manchester City -0.5,1.6500
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,spreads,0.75,Bovada,Leeds United +0.75,2.0000
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,spreads,-0.75,Bovada,Manchester City -0.75,1.8300
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,spreads,0.75,BetOnline.ag,Leeds United +0.75,1.9800
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,spreads,-0.75,BetOnline.ag,Manchester City -0.75,1.8700
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,spreads,0.75,LowVig.ag,Leeds United +0.75,1.9800
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,spreads,-0.75,LowVig.ag,Manchester City -0.75,1.8700
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,spreads,1.0,BetUS,Leeds United +1,1.6900
+2026-12-02T12:04:38+00:00,10abd18165c999264777913e42c9f96c,Manchester City vs Leeds United,spreads,-1.0,BetUS,Manchester City -1,2.2500
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,totals,2.5,BetMGM,Over +2.5,1.5700
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,totals,2.5,BetMGM,Under +2.5,2.2500
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,totals,2.5,MyBookie.ag,Over +2.5,1.5700
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,totals,2.5,MyBookie.ag,Under +2.5,2.3000
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,totals,3.0,Bovada,Over +3,1.9100
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,totals,3.0,Bovada,Under +3,1.9100
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,totals,2.5,BetRivers,Over +2.5,1.5600
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,totals,2.5,BetRivers,Under +2.5,2.4000
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,totals,2.75,BetOnline.ag,Over +2.75,1.7400
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,totals,2.75,BetOnline.ag,Under +2.75,2.1100
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,totals,2.75,LowVig.ag,Over +2.75,1.7400
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,totals,2.75,LowVig.ag,Under +2.75,2.1100
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,totals,3.0,BetUS,Over +3,1.9300
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,totals,3.0,BetUS,Under +3,1.8800
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,h2h,,FanDuel,Liverpool,1.2800
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,h2h,,FanDuel,Sunderland,10.5000
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,h2h,,FanDuel,Draw,5.9000
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,h2h,,MyBookie.ag,Liverpool,1.2900
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,h2h,,MyBookie.ag,Sunderland,9.4000
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,h2h,,MyBookie.ag,Draw,5.7000
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,h2h,,Bovada,Liverpool,1.3100
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,h2h,,Bovada,Sunderland,9.5000
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,h2h,,Bovada,Draw,5.6000
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,h2h,,BetRivers,Liverpool,1.3000
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,h2h,,BetRivers,Sunderland,10.0000
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,h2h,,BetRivers,Draw,5.4000
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,h2h,,DraftKings,Liverpool,1.3000
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,h2h,,DraftKings,Sunderland,10.0000
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,h2h,,DraftKings,Draw,5.7500
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,h2h,,BetUS,Liverpool,1.3000
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,h2h,,BetUS,Sunderland,10.0000
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,h2h,,BetUS,Draw,5.7000
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,spreads,-1.5,MyBookie.ag,Liverpool -1.5,1.8100
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,spreads,1.5,MyBookie.ag,Sunderland +1.5,1.9400
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,spreads,-1.5,Bovada,Liverpool -1.5,1.8500
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,spreads,1.5,Bovada,Sunderland +1.5,1.9800
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,spreads,-1.75,BetOnline.ag,Liverpool -1.75,2.1200
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,spreads,1.75,BetOnline.ag,Sunderland +1.75,1.7500
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,spreads,-1.75,LowVig.ag,Liverpool -1.75,2.1200
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,spreads,1.75,LowVig.ag,Sunderland +1.75,1.7500
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,spreads,-1.5,BetUS,Liverpool -1.5,1.8700
+2026-12-02T12:04:38+00:00,9629fcc970336d106d144eaa25cec853,Liverpool vs Sunderland,spreads,1.5,BetUS,Sunderland +1.5,1.9500
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,h2h,,MyBookie.ag,Arsenal,1.9600
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,h2h,,MyBookie.ag,Brentford,3.7000
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,h2h,,MyBookie.ag,Draw,3.5500
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,h2h,,FanDuel,Arsenal,1.9500
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,h2h,,FanDuel,Brentford,3.8000
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,h2h,,FanDuel,Draw,3.6000
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,h2h,,Bovada,Arsenal,2.0000
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,h2h,,Bovada,Brentford,3.7000
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,h2h,,Bovada,Draw,3.5500
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,h2h,,BetRivers,Arsenal,1.9400
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,h2h,,BetRivers,Brentford,3.9000
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,h2h,,BetRivers,Draw,3.7500
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,h2h,,DraftKings,Arsenal,2.0000
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,h2h,,DraftKings,Brentford,3.7500
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,h2h,,DraftKings,Draw,3.6000
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,h2h,,BetUS,Arsenal,2.0000
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,h2h,,BetUS,Brentford,3.7000
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,h2h,,BetUS,Draw,3.5500
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,spreads,-0.5,MyBookie.ag,Arsenal -0.5,1.9200
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,spreads,0.5,MyBookie.ag,Brentford +0.5,1.8200
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,spreads,-0.5,Bovada,Arsenal -0.5,1.9500
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,spreads,0.5,Bovada,Brentford +0.5,1.8700
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,spreads,-0.25,LowVig.ag,Arsenal -0.25,1.7100
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,spreads,0.25,LowVig.ag,Brentford +0.25,2.2000
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,spreads,-0.25,BetOnline.ag,Arsenal -0.25,1.7100
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,spreads,0.25,BetOnline.ag,Brentford +0.25,2.2000
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,spreads,-0.5,BetUS,Arsenal -0.5,1.9500
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,spreads,0.5,BetUS,Brentford +0.5,1.8700
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,totals,2.5,MyBookie.ag,Over +2.5,1.7800
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,totals,2.5,MyBookie.ag,Under +2.5,1.9700
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,totals,2.5,BetMGM,Over +2.5,1.7400
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,totals,2.5,BetMGM,Under +2.5,1.9500
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,totals,2.5,Bovada,Over +2.5,1.8200
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,totals,2.5,Bovada,Under +2.5,2.0200
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,totals,2.5,BetRivers,Over +2.5,1.7600
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,totals,2.5,BetRivers,Under +2.5,2.0500
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,totals,2.75,LowVig.ag,Over +2.75,2.0500
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,totals,2.75,LowVig.ag,Under +2.75,1.7900
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,totals,2.75,BetOnline.ag,Over +2.75,2.0500
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,totals,2.75,BetOnline.ag,Under +2.75,1.7900
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,totals,2.5,BetUS,Over +2.5,1.8300
+2026-12-02T12:04:38+00:00,5f5235df01a384e23ff224101ff175e1,Brentford vs Arsenal,totals,2.5,BetUS,Under +2.5,2.0000
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,h2h,,MyBookie.ag,Aston Villa,1.9300
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,h2h,,MyBookie.ag,Everton,3.7500
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,h2h,,MyBookie.ag,Draw,3.6000
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,h2h,,FanDuel,Aston Villa,1.9500
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,h2h,,FanDuel,Everton,3.8000
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,h2h,,FanDuel,Draw,3.6000
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,h2h,,Bovada,Aston Villa,1.9500
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,h2h,,Bovada,Everton,3.8000
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,h2h,,Bovada,Draw,3.6500
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,h2h,,BetRivers,Aston Villa,1.9300
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,h2h,,BetRivers,Everton,3.9000
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,h2h,,BetRivers,Draw,3.6000
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,h2h,,DraftKings,Aston Villa,1.9500
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,h2h,,DraftKings,Everton,3.8000
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,h2h,,DraftKings,Draw,3.7000
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,h2h,,BetUS,Aston Villa,1.9500
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,h2h,,BetUS,Everton,3.7000
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,h2h,,BetUS,Draw,3.7100
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,spreads,-0.5,MyBookie.ag,Aston Villa -0.5,1.9000
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,spreads,0.5,MyBookie.ag,Everton +0.5,1.8400
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,spreads,-0.5,Bovada,Aston Villa -0.5,1.9500
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,spreads,0.5,Bovada,Everton +0.5,1.8700
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,spreads,-0.25,BetOnline.ag,Aston Villa -0.25,1.6900
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,spreads,0.25,BetOnline.ag,Everton +0.25,2.2000
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,spreads,-0.25,LowVig.ag,Aston Villa -0.25,1.6900
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,spreads,0.25,LowVig.ag,Everton +0.25,2.2000
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,spreads,-0.5,BetUS,Aston Villa -0.5,1.9500
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,spreads,0.5,BetUS,Everton +0.5,1.8700
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,totals,2.5,MyBookie.ag,Over +2.5,1.7600
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,totals,2.5,MyBookie.ag,Under +2.5,1.9900
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,totals,2.5,BetMGM,Over +2.5,1.7400
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,totals,2.5,BetMGM,Under +2.5,1.9500
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,totals,2.5,Bovada,Over +2.5,1.8200
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,totals,2.5,Bovada,Under +2.5,2.0200
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,totals,2.5,BetRivers,Over +2.5,1.7400
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,totals,2.5,BetRivers,Under +2.5,2.0700
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,totals,2.75,BetOnline.ag,Over +2.75,2.0200
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,totals,2.75,BetOnline.ag,Under +2.75,1.8300
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,totals,2.75,LowVig.ag,Over +2.75,2.0200
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,totals,2.75,LowVig.ag,Under +2.75,1.8300
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,totals,2.5,BetUS,Over +2.5,1.7700
+2026-12-02T12:04:38+00:00,2198fb9aab762e9e1c8c6af4113a1d31,Aston Villa vs Everton,totals,2.5,BetUS,Under +2.5,2.1000
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,h2h,,FanDuel,Bournemouth,2.1500
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,h2h,,FanDuel,Brighton and Hove Albion,3.3000
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,h2h,,FanDuel,Draw,3.5000
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,h2h,,MyBookie.ag,Bournemouth,2.1500
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,h2h,,MyBookie.ag,Brighton and Hove Albion,3.2400
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,h2h,,MyBookie.ag,Draw,3.5000
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,h2h,,Bovada,Bournemouth,2.1500
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,h2h,,Bovada,Brighton and Hove Albion,3.3000
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,h2h,,Bovada,Draw,3.5500
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,h2h,,BetRivers,Bournemouth,2.1400
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,h2h,,BetRivers,Brighton and Hove Albion,3.2500
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,h2h,,BetRivers,Draw,3.8500
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,h2h,,DraftKings,Bournemouth,2.1500
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,h2h,,DraftKings,Brighton and Hove Albion,3.3000
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,h2h,,DraftKings,Draw,3.5000
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,h2h,,BetUS,Bournemouth,2.1500
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,h2h,,BetUS,Brighton and Hove Albion,3.3000
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,h2h,,BetUS,Draw,3.5500
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,spreads,-0.5,MyBookie.ag,Bournemouth -0.5,2.1000
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,spreads,0.5,MyBookie.ag,Brighton and Hove Albion +0.5,1.6800
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,spreads,-0.25,Bovada,Bournemouth -0.25,1.8700
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,spreads,0.25,Bovada,Brighton and Hove Albion +0.25,1.9500
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,spreads,-0.25,BetOnline.ag,Bournemouth -0.25,1.8600
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,spreads,0.25,BetOnline.ag,Brighton and Hove Albion +0.25,1.9900
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,spreads,-0.25,LowVig.ag,Bournemouth -0.25,1.8600
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,spreads,0.25,LowVig.ag,Brighton and Hove Albion +0.25,1.9900
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,spreads,-0.5,BetUS,Bournemouth -0.5,2.1500
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,spreads,0.5,BetUS,Brighton and Hove Albion +0.5,1.7400
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,totals,2.5,MyBookie.ag,Over +2.5,1.7100
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,totals,2.5,MyBookie.ag,Under +2.5,2.0600
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,totals,2.5,BetMGM,Over +2.5,1.6900
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,totals,2.5,BetMGM,Under +2.5,2.0500
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,totals,3.0,Bovada,Over +3,2.1500
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,totals,3.0,Bovada,Under +3,1.7100
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,totals,2.5,BetRivers,Over +2.5,1.6500
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,totals,2.5,BetRivers,Under +2.5,2.2000
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,totals,2.75,BetOnline.ag,Over +2.75,1.9300
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,totals,2.75,BetOnline.ag,Under +2.75,1.9300
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,totals,2.75,LowVig.ag,Over +2.75,1.9300
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,totals,2.75,LowVig.ag,Under +2.75,1.9300
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,totals,2.5,BetUS,Over +2.5,1.7400
+2026-12-02T12:04:38+00:00,28546d4aefd5efb320c2d2ceee11b66d,Bournemouth vs Brighton and Hove Albion,totals,2.5,BetUS,Under +2.5,2.1500
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,h2h,,FanDuel,Manchester United,2.8000
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,h2h,,FanDuel,Newcastle United,2.3500
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,h2h,,FanDuel,Draw,3.7000
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,h2h,,MyBookie.ag,Manchester United,2.6900
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,h2h,,MyBookie.ag,Newcastle United,2.4000
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,h2h,,MyBookie.ag,Draw,3.7000
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,h2h,,Bovada,Manchester United,2.7500
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,h2h,,Bovada,Newcastle United,2.4000
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,h2h,,Bovada,Draw,3.7000
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,h2h,,BetRivers,Manchester United,2.8500
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,h2h,,BetRivers,Newcastle United,2.3300
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,h2h,,BetRivers,Draw,3.8500
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,h2h,,DraftKings,Manchester United,2.7500
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,h2h,,DraftKings,Newcastle United,2.4000
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,h2h,,DraftKings,Draw,3.7500
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,h2h,,BetUS,Manchester United,2.7500
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,h2h,,BetUS,Newcastle United,2.4000
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,h2h,,BetUS,Draw,3.7000
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,totals,3.5,BetMGM,Over +3.5,2.3000
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,totals,3.5,BetMGM,Under +3.5,1.5400
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,totals,3.5,MyBookie.ag,Over +3.5,2.3200
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,totals,3.5,MyBookie.ag,Under +3.5,1.5600
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,totals,3.0,Bovada,Over +3,1.8300
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,totals,3.0,Bovada,Under +3,2.0000
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,totals,3.5,BetRivers,Over +3.5,2.2500
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,totals,3.5,BetRivers,Under +3.5,1.6300
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,totals,3.25,LowVig.ag,Over +3.25,2.1700
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,totals,3.25,LowVig.ag,Under +3.25,1.7100
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,totals,3.25,BetOnline.ag,Over +3.25,2.1700
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,totals,3.25,BetOnline.ag,Under +3.25,1.7100
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,totals,3.0,BetUS,Over +3,1.9100
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,totals,3.0,BetUS,Under +3,1.9100
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,spreads,0.5,MyBookie.ag,Manchester United +0.5,1.5600
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,spreads,-0.5,MyBookie.ag,Newcastle United -0.5,2.3300
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,spreads,0.0,Bovada,Manchester United +0,2.0500
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,spreads,0.0,Bovada,Newcastle United +0,1.8000
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,spreads,0.25,LowVig.ag,Manchester United +0.25,1.8000
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,spreads,-0.25,LowVig.ag,Newcastle United -0.25,2.0800
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,spreads,0.25,BetOnline.ag,Manchester United +0.25,1.8000
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,spreads,-0.25,BetOnline.ag,Newcastle United -0.25,2.0800
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,spreads,0.0,BetUS,Manchester United +0,2.0500
+2026-12-02T12:04:38+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United vs Manchester United,spreads,0.0,BetUS,Newcastle United +0,1.8000
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,h2h,,BetRivers,Real Madrid,1.3800
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,h2h,,BetRivers,Real Sociedad,6.7500
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,h2h,,BetRivers,Draw,5.4000
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,h2h,,FanDuel,Real Madrid,1.4000
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,h2h,,FanDuel,Real Sociedad,6.0000
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,h2h,,FanDuel,Draw,5.5000
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,h2h,,Bovada,Real Madrid,1.4200
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,h2h,,Bovada,Real Sociedad,6.0000
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,h2h,,Bovada,Draw,5.4000
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,h2h,,DraftKings,Real Madrid,1.4300
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,h2h,,DraftKings,Real Sociedad,6.0000
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,h2h,,DraftKings,Draw,5.5000
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,h2h,,BetMGM,Real Madrid,1.4800
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,h2h,,BetMGM,Real Sociedad,5.2500
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,h2h,,BetMGM,Draw,5.5000
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,h2h,,BetUS,Real Madrid,1.4200
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,h2h,,BetUS,Real Sociedad,6.0000
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,h2h,,BetUS,Draw,5.4000
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,totals,3.5,BetRivers,Over +3.5,1.7100
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,totals,3.5,BetRivers,Under +3.5,2.1000
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,totals,3.75,Bovada,Over +3.75,1.9500
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,totals,3.75,Bovada,Under +3.75,1.8700
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,totals,3.75,BetOnline.ag,Over +3.75,1.9400
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,totals,3.75,BetOnline.ag,Under +3.75,1.8900
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,totals,3.75,LowVig.ag,Over +3.75,1.9400
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,totals,3.75,LowVig.ag,Under +3.75,1.8900
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,totals,3.5,BetMGM,Over +3.5,1.7400
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,totals,3.5,BetMGM,Under +3.5,1.9800
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,totals,3.5,BetUS,Over +3.5,1.7700
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,totals,3.5,BetUS,Under +3.5,2.1000
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,spreads,-1.25,Bovada,Real Madrid -1.25,1.8700
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,spreads,1.25,Bovada,Real Sociedad +1.25,1.9500
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,spreads,-1.25,BetOnline.ag,Real Madrid -1.25,1.8700
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,spreads,1.25,BetOnline.ag,Real Sociedad +1.25,2.0000
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,spreads,-1.25,LowVig.ag,Real Madrid -1.25,1.8700
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,spreads,1.25,LowVig.ag,Real Sociedad +1.25,2.0000
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,spreads,-1.5,BetUS,Real Madrid -1.5,2.1000
+2026-12-02T12:04:38+00:00,dc10f5ff4125d724e0fbfe7efe6d86aa,Real Sociedad vs Real Madrid,spreads,1.5,BetUS,Real Sociedad +1.5,1.7700
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,h2h,,BetRivers,Atlético Madrid,7.0000
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,h2h,,BetRivers,Barcelona,1.3800
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,h2h,,BetRivers,Draw,5.3000
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,h2h,,FanDuel,Atlético Madrid,7.0000
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,h2h,,FanDuel,Barcelona,1.3700
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,h2h,,FanDuel,Draw,5.7000
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,h2h,,Bovada,Atlético Madrid,7.0000
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,h2h,,Bovada,Barcelona,1.3600
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,h2h,,Bovada,Draw,5.6000
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,h2h,,DraftKings,Atlético Madrid,7.0000
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,h2h,,DraftKings,Barcelona,1.3800
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,h2h,,DraftKings,Draw,5.7500
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,h2h,,BetMGM,Atlético Madrid,6.5000
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,h2h,,BetMGM,Barcelona,1.4000
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,h2h,,BetMGM,Draw,5.7500
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,h2h,,BetUS,Atlético Madrid,6.7500
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,h2h,,BetUS,Barcelona,1.3800
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,h2h,,BetUS,Draw,5.5500
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,totals,3.5,BetRivers,Over +3.5,1.7600
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,totals,3.5,BetRivers,Under +3.5,2.0200
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,totals,3.75,BetOnline.ag,Over +3.75,2.0400
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,totals,3.75,BetOnline.ag,Under +3.75,1.8000
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,totals,3.75,LowVig.ag,Over +3.75,2.0400
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,totals,3.75,LowVig.ag,Under +3.75,1.8000
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,totals,3.5,BetMGM,Over +3.5,1.8900
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,totals,3.5,BetMGM,Under +3.5,1.8300
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,totals,3.5,BetUS,Over +3.5,1.8300
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,totals,3.5,BetUS,Under +3.5,2.0000
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,spreads,1.25,BetOnline.ag,Atlético Madrid +1.25,2.0800
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,spreads,-1.25,BetOnline.ag,Barcelona -1.25,1.7800
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,spreads,1.25,LowVig.ag,Atlético Madrid +1.25,2.0800
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,spreads,-1.25,LowVig.ag,Barcelona -1.25,1.7800
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,spreads,1.5,BetUS,Atlético Madrid +1.5,1.8300
+2026-12-02T12:04:38+00:00,b8a455b28ca30fd95640228161c7c5c5,Barcelona vs Atlético Madrid,spreads,-1.5,BetUS,Barcelona -1.5,2.0000
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,BetMGM,New England Revolution,2.8000
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,BetMGM,Philadelphia Union,2.3500
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,BetMGM,Draw,3.4000
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,MyBookie.ag,New England Revolution,2.7900
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,MyBookie.ag,Philadelphia Union,2.4000
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,MyBookie.ag,Draw,3.5000
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,BetRivers,New England Revolution,2.8800
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,BetRivers,Philadelphia Union,2.2500
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,BetRivers,Draw,3.5500
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,BetUS,New England Revolution,2.8000
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,BetUS,Philadelphia Union,2.4000
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,BetUS,Draw,3.6000
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,Bovada,New England Revolution,2.8500
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,Bovada,Philadelphia Union,2.3900
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,Bovada,Draw,3.4000
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,FanDuel,New England Revolution,2.8500
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,FanDuel,Philadelphia Union,2.3500
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,FanDuel,Draw,3.5000
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,BetOnline.ag,New England Revolution,2.9400
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,BetOnline.ag,Philadelphia Union,2.4500
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,BetOnline.ag,Draw,3.4900
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,LowVig.ag,New England Revolution,2.9400
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,LowVig.ag,Philadelphia Union,2.4500
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,LowVig.ag,Draw,3.4900
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,DraftKings,New England Revolution,2.8000
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,DraftKings,Philadelphia Union,2.3500
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,h2h,,DraftKings,Draw,3.3500
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,totals,2.5,BetMGM,Over +2.5,1.6500
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,totals,2.5,BetMGM,Under +2.5,2.1000
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,totals,2.5,MyBookie.ag,Over +2.5,1.6500
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,totals,2.5,MyBookie.ag,Under +2.5,2.1500
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,totals,2.5,BetRivers,Over +2.5,1.6000
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,totals,2.5,BetRivers,Under +2.5,2.2800
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,totals,2.5,BetUS,Over +2.5,1.7100
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,totals,2.5,BetUS,Under +2.5,2.1000
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,totals,2.75,Bovada,Over +2.75,1.8500
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,totals,2.75,Bovada,Under +2.75,1.9800
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,totals,2.5,BetOnline.ag,Over +2.5,1.7100
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,totals,2.5,BetOnline.ag,Under +2.5,2.0800
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,totals,2.5,LowVig.ag,Over +2.5,1.7100
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,totals,2.5,LowVig.ag,Under +2.5,2.0800
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,spreads,0.5,MyBookie.ag,New England Revolution +0.5,1.5600
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,spreads,-0.5,MyBookie.ag,Philadelphia Union -0.5,2.3300
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,spreads,0.0,BetUS,New England Revolution +0,2.0000
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,spreads,0.0,BetUS,Philadelphia Union +0,1.7700
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,spreads,0.25,Bovada,New England Revolution +0.25,1.7700
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,spreads,-0.25,Bovada,Philadelphia Union -0.25,2.1000
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,spreads,0.0,BetOnline.ag,New England Revolution +0,2.0700
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,spreads,0.0,BetOnline.ag,Philadelphia Union +0,1.7600
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,spreads,0.0,LowVig.ag,New England Revolution +0,2.0700
+2026-12-02T12:04:38+00:00,4e268555616b85f94cede3ec3c3f855c,New England Revolution vs Philadelphia Union,spreads,0.0,LowVig.ag,Philadelphia Union +0,1.7600
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,BetMGM,Los Angeles FC,2.4500
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,BetMGM,St. Louis City SC,2.7000
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,BetMGM,Draw,3.4000
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,MyBookie.ag,Los Angeles FC,2.5000
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,MyBookie.ag,St. Louis City SC,2.7300
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,MyBookie.ag,Draw,3.4000
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,BetRivers,Los Angeles FC,2.4500
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,BetRivers,St. Louis City SC,2.6000
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,BetRivers,Draw,3.5500
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,BetUS,Los Angeles FC,2.5000
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,BetUS,St. Louis City SC,2.7500
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,BetUS,Draw,3.4000
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,Bovada,Los Angeles FC,2.5000
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,Bovada,St. Louis City SC,2.7600
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,Bovada,Draw,3.3000
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,FanDuel,Los Angeles FC,2.5000
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,FanDuel,St. Louis City SC,2.7500
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,FanDuel,Draw,3.3000
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,LowVig.ag,Los Angeles FC,2.6600
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,LowVig.ag,St. Louis City SC,2.7400
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,LowVig.ag,Draw,3.4000
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,BetOnline.ag,Los Angeles FC,2.6600
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,BetOnline.ag,St. Louis City SC,2.7400
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,BetOnline.ag,Draw,3.4000
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,DraftKings,Los Angeles FC,2.4500
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,DraftKings,St. Louis City SC,2.7000
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,h2h,,DraftKings,Draw,3.3000
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,totals,2.5,BetMGM,Over +2.5,1.6900
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,totals,2.5,BetMGM,Under +2.5,2.0000
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,totals,2.5,MyBookie.ag,Over +2.5,1.7100
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,totals,2.5,MyBookie.ag,Under +2.5,2.0600
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,totals,2.5,BetRivers,Over +2.5,1.6600
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,totals,2.5,BetRivers,Under +2.5,2.1800
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,totals,2.5,BetUS,Over +2.5,1.7700
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,totals,2.5,BetUS,Under +2.5,2.0000
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,totals,2.75,Bovada,Over +2.75,1.9500
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,totals,2.75,Bovada,Under +2.75,1.8700
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,totals,2.5,LowVig.ag,Over +2.5,1.7700
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,totals,2.5,LowVig.ag,Under +2.5,2.0200
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,totals,2.5,BetOnline.ag,Over +2.5,1.7700
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,totals,2.5,BetOnline.ag,Under +2.5,2.0200
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,spreads,-0.5,MyBookie.ag,Los Angeles FC -0.5,2.4200
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,spreads,0.5,MyBookie.ag,St. Louis City SC +0.5,1.5200
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,spreads,0.0,BetUS,Los Angeles FC +0,1.8700
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,spreads,0.0,BetUS,St. Louis City SC +0,1.8700
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,spreads,0.0,Bovada,Los Angeles FC +0,1.8200
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,spreads,0.0,Bovada,St. Louis City SC +0,2.0200
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,spreads,0.0,LowVig.ag,Los Angeles FC +0,1.8800
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,spreads,0.0,LowVig.ag,St. Louis City SC +0,1.9300
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,spreads,0.0,BetOnline.ag,Los Angeles FC +0,1.8800
+2026-12-02T12:04:38+00:00,3774e9d166bf244dff3b36a77d128780,St. Louis City SC vs Los Angeles FC,spreads,0.0,BetOnline.ag,St. Louis City SC +0,1.9300
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,BetMGM,Houston Dynamo,3.4000
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,BetMGM,San Jose Earthquakes,2.0500
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,BetMGM,Draw,3.4000
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,MyBookie.ag,Houston Dynamo,3.4800
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,MyBookie.ag,San Jose Earthquakes,2.0600
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,MyBookie.ag,Draw,3.4800
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,BetRivers,Houston Dynamo,3.3500
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,BetRivers,San Jose Earthquakes,2.0200
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,BetRivers,Draw,3.6000
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,DraftKings,Houston Dynamo,3.4500
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,DraftKings,San Jose Earthquakes,2.0000
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,DraftKings,Draw,3.4000
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,BetUS,Houston Dynamo,3.6000
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,BetUS,San Jose Earthquakes,2.0000
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,BetUS,Draw,3.6000
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,Bovada,Houston Dynamo,3.6500
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,Bovada,San Jose Earthquakes,1.9900
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,Bovada,Draw,3.4500
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,FanDuel,Houston Dynamo,3.5000
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,FanDuel,San Jose Earthquakes,2.0500
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,FanDuel,Draw,3.4000
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,LowVig.ag,Houston Dynamo,3.7500
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,LowVig.ag,San Jose Earthquakes,2.0200
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,LowVig.ag,Draw,3.6600
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,BetOnline.ag,Houston Dynamo,3.7500
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,BetOnline.ag,San Jose Earthquakes,2.0200
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,h2h,,BetOnline.ag,Draw,3.6600
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,totals,2.5,BetMGM,Over +2.5,1.7700
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,totals,2.5,BetMGM,Under +2.5,1.9100
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,totals,2.5,MyBookie.ag,Over +2.5,1.8000
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,totals,2.5,MyBookie.ag,Under +2.5,1.9400
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,totals,2.5,BetRivers,Over +2.5,1.6800
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,totals,2.5,BetRivers,Under +2.5,2.1200
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,totals,2.5,BetUS,Over +2.5,1.8000
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,totals,2.5,BetUS,Under +2.5,1.9500
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,totals,2.5,Bovada,Over +2.5,1.8300
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,totals,2.5,Bovada,Under +2.5,2.0000
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,totals,2.5,LowVig.ag,Over +2.5,1.8000
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,totals,2.5,LowVig.ag,Under +2.5,1.9600
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,totals,2.5,BetOnline.ag,Over +2.5,1.8000
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,totals,2.5,BetOnline.ag,Under +2.5,1.9600
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,spreads,0.5,MyBookie.ag,Houston Dynamo +0.5,1.7400
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,spreads,-0.5,MyBookie.ag,San Jose Earthquakes -0.5,2.0200
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,spreads,0.5,BetUS,Houston Dynamo +0.5,1.7700
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,spreads,-0.5,BetUS,San Jose Earthquakes -0.5,2.0000
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,spreads,0.5,Bovada,Houston Dynamo +0.5,1.8300
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,spreads,-0.5,Bovada,San Jose Earthquakes -0.5,2.0000
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,spreads,0.5,LowVig.ag,Houston Dynamo +0.5,1.7700
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,spreads,-0.5,LowVig.ag,San Jose Earthquakes -0.5,2.0200
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,spreads,0.5,BetOnline.ag,Houston Dynamo +0.5,1.7700
+2026-12-02T12:04:38+00:00,a6702828a0bbc145fc7bbe318f0896a5,San Jose Earthquakes vs Houston Dynamo,spreads,-0.5,BetOnline.ag,San Jose Earthquakes -0.5,2.0200
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,BetRivers,Atletico Mineiro,3.4000
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,BetRivers,Bahia,1.8500
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,BetRivers,Draw,3.8000
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,BetMGM,Atletico Mineiro,3.7500
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,BetMGM,Bahia,1.8700
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,BetMGM,Draw,3.9000
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,MyBookie.ag,Atletico Mineiro,3.8000
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,MyBookie.ag,Bahia,1.8500
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,MyBookie.ag,Draw,3.8500
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,LowVig.ag,Atletico Mineiro,3.8800
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,LowVig.ag,Bahia,1.8500
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,LowVig.ag,Draw,4.0000
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,BetOnline.ag,Atletico Mineiro,3.8800
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,BetOnline.ag,Bahia,1.8500
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,BetOnline.ag,Draw,4.0000
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,DraftKings,Atletico Mineiro,3.7000
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,DraftKings,Bahia,1.8300
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,DraftKings,Draw,4.0000
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,FanDuel,Atletico Mineiro,3.8000
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,FanDuel,Bahia,1.7700
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,FanDuel,Draw,4.0000
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,BetUS,Atletico Mineiro,4.2000
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,BetUS,Bahia,1.7900
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,BetUS,Draw,3.7000
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,Bovada,Atletico Mineiro,3.7000
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,Bovada,Bahia,1.8700
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,h2h,,Bovada,Draw,3.8500
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,totals,2.5,BetRivers,Over +2.5,1.5700
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,totals,2.5,BetRivers,Under +2.5,2.2800
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,totals,3.5,BetMGM,Over +3.5,2.3000
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,totals,3.5,BetMGM,Under +3.5,1.5400
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,totals,3.5,MyBookie.ag,Over +3.5,2.3200
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,totals,3.5,MyBookie.ag,Under +3.5,1.5700
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,totals,3.0,LowVig.ag,Over +3,1.8500
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,totals,3.0,LowVig.ag,Under +3,1.9300
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,totals,3.0,BetOnline.ag,Over +3,1.8500
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,totals,3.0,BetOnline.ag,Under +3,1.9300
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,totals,3.0,BetUS,Over +3,1.9100
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,totals,3.0,BetUS,Under +3,1.8700
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,totals,3.0,Bovada,Over +3,1.8900
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,totals,3.0,Bovada,Under +3,1.9300
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,spreads,0.5,MyBookie.ag,Atletico Mineiro +0.5,1.9200
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,spreads,-0.5,MyBookie.ag,Bahia -0.5,1.8300
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,spreads,0.5,LowVig.ag,Atletico Mineiro +0.5,1.9700
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,spreads,-0.5,LowVig.ag,Bahia -0.5,1.8500
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,spreads,0.5,BetOnline.ag,Atletico Mineiro +0.5,1.9700
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,spreads,-0.5,BetOnline.ag,Bahia -0.5,1.8500
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,spreads,0.5,BetUS,Atletico Mineiro +0.5,1.8900
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,spreads,-0.5,BetUS,Bahia -0.5,1.8500
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,spreads,0.5,Bovada,Atletico Mineiro +0.5,2.0000
+2026-12-02T12:04:38+00:00,78e59dc78684b1b59d153bde56710ba3,Bahia vs Atletico Mineiro,spreads,-0.5,Bovada,Bahia -0.5,1.8300
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,h2h,,BetRivers,Atletico Paranaense,1.4300
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,h2h,,BetRivers,Sao Paulo,6.5000
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,h2h,,BetRivers,Draw,4.1000
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,h2h,,BetOnline.ag,Atletico Paranaense,1.4900
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,h2h,,BetOnline.ag,Sao Paulo,7.0000
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,h2h,,BetOnline.ag,Draw,4.2500
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,h2h,,LowVig.ag,Atletico Paranaense,1.4900
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,h2h,,LowVig.ag,Sao Paulo,7.0000
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,h2h,,LowVig.ag,Draw,4.2500
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,h2h,,DraftKings,Atletico Paranaense,1.4900
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,h2h,,DraftKings,Sao Paulo,6.5000
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,h2h,,DraftKings,Draw,4.3000
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,h2h,,FanDuel,Atletico Paranaense,1.4500
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,h2h,,FanDuel,Sao Paulo,6.5000
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,h2h,,FanDuel,Draw,4.2000
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,h2h,,BetUS,Atletico Paranaense,1.4600
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,h2h,,BetUS,Sao Paulo,7.5000
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,h2h,,BetUS,Draw,4.0000
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,h2h,,Bovada,Atletico Paranaense,1.5000
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,h2h,,Bovada,Sao Paulo,6.0000
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,h2h,,Bovada,Draw,4.2000
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,totals,2.5,BetRivers,Over +2.5,1.8000
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,totals,2.5,BetRivers,Under +2.5,1.9400
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,totals,2.5,BetOnline.ag,Over +2.5,1.9500
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,totals,2.5,BetOnline.ag,Under +2.5,1.8300
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,totals,2.5,LowVig.ag,Over +2.5,1.9500
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,totals,2.5,LowVig.ag,Under +2.5,1.8300
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,totals,2.5,BetUS,Over +2.5,1.9100
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,totals,2.5,BetUS,Under +2.5,1.8300
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,totals,2.5,Bovada,Over +2.5,1.9500
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,totals,2.5,Bovada,Under +2.5,1.8700
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,spreads,-1.0,BetOnline.ag,Atletico Paranaense -1,1.8300
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,spreads,1.0,BetOnline.ag,Sao Paulo +1,1.9800
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,spreads,-1.0,LowVig.ag,Atletico Paranaense -1,1.8300
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,spreads,1.0,LowVig.ag,Sao Paulo +1,1.9800
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,spreads,-1.0,BetUS,Atletico Paranaense -1,1.8300
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,spreads,1.0,BetUS,Sao Paulo +1,1.9100
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,spreads,-1.0,Bovada,Atletico Paranaense -1,1.8700
+2026-12-02T12:04:38+00:00,cb5725273f12840cd6f8ecc7ac1db23b,Atletico Paranaense vs Sao Paulo,spreads,1.0,Bovada,Sao Paulo +1,1.9500
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,BetRivers,Botafogo,3.8500
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,BetRivers,Santos,1.7300
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,BetRivers,Draw,3.8500
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,BetMGM,Botafogo,4.2000
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,BetMGM,Santos,1.7400
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,BetMGM,Draw,4.0000
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,MyBookie.ag,Botafogo,4.3000
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,MyBookie.ag,Santos,1.7400
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,MyBookie.ag,Draw,4.0000
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,LowVig.ag,Botafogo,4.2500
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,LowVig.ag,Santos,1.7400
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,LowVig.ag,Draw,4.1500
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,BetOnline.ag,Botafogo,4.2500
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,BetOnline.ag,Santos,1.7400
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,BetOnline.ag,Draw,4.1500
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,DraftKings,Botafogo,4.1000
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,DraftKings,Santos,1.7400
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,DraftKings,Draw,4.1000
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,FanDuel,Botafogo,4.2000
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,FanDuel,Santos,1.6900
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,FanDuel,Draw,4.1000
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,BetUS,Botafogo,4.2000
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,BetUS,Santos,1.7400
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,BetUS,Draw,4.0500
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,Bovada,Botafogo,4.0000
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,Bovada,Santos,1.7600
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,h2h,,Bovada,Draw,3.9500
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,totals,3.5,BetRivers,Over +3.5,2.2300
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,totals,3.5,BetRivers,Under +3.5,1.6100
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,totals,3.5,BetMGM,Over +3.5,2.2000
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,totals,3.5,BetMGM,Under +3.5,1.5700
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,totals,3.5,MyBookie.ag,Over +3.5,2.2600
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,totals,3.5,MyBookie.ag,Under +3.5,1.6000
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,totals,3.0,LowVig.ag,Over +3,1.8200
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,totals,3.0,LowVig.ag,Under +3,1.9600
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,totals,3.0,BetOnline.ag,Over +3,1.8200
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,totals,3.0,BetOnline.ag,Under +3,1.9600
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,totals,3.0,BetUS,Over +3,1.8300
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,totals,3.0,BetUS,Under +3,1.9100
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,totals,3.0,Bovada,Over +3,1.8500
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,totals,3.0,Bovada,Under +3,1.9800
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,spreads,0.5,MyBookie.ag,Botafogo +0.5,2.0600
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,spreads,-0.5,MyBookie.ag,Santos -0.5,1.7100
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,spreads,0.5,LowVig.ag,Botafogo +0.5,2.0900
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,spreads,-0.5,LowVig.ag,Santos -0.5,1.7400
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,spreads,0.5,BetOnline.ag,Botafogo +0.5,2.0900
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,spreads,-0.5,BetOnline.ag,Santos -0.5,1.7400
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,spreads,0.5,BetUS,Botafogo +0.5,2.0500
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,spreads,-0.5,BetUS,Santos -0.5,1.7400
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,spreads,0.75,Bovada,Botafogo +0.75,1.8900
+2026-12-02T12:04:38+00:00,daee481cabfc5ccc30c777d18e2bda08,Santos vs Botafogo,spreads,-0.75,Bovada,Santos -0.75,1.9300
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,BetRivers,Bragantino-SP,1.6200
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,BetRivers,Fluminense,4.5000
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,BetRivers,Draw,3.9000
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,BetMGM,Bragantino-SP,1.6500
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,BetMGM,Fluminense,4.8000
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,BetMGM,Draw,4.1000
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,MyBookie.ag,Bragantino-SP,1.6000
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,MyBookie.ag,Fluminense,5.1000
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,MyBookie.ag,Draw,4.2000
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,LowVig.ag,Bragantino-SP,1.5900
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,LowVig.ag,Fluminense,5.2500
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,LowVig.ag,Draw,4.3000
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,BetOnline.ag,Bragantino-SP,1.5900
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,BetOnline.ag,Fluminense,5.2500
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,BetOnline.ag,Draw,4.3000
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,DraftKings,Bragantino-SP,1.6100
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,DraftKings,Fluminense,5.0000
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,DraftKings,Draw,4.2000
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,FanDuel,Bragantino-SP,1.5400
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,FanDuel,Fluminense,5.4000
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,FanDuel,Draw,4.2000
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,BetUS,Bragantino-SP,1.5300
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,BetUS,Fluminense,5.5000
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,BetUS,Draw,4.1000
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,Bovada,Bragantino-SP,1.6200
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,Bovada,Fluminense,4.9000
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,h2h,,Bovada,Draw,4.1000
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,totals,2.5,BetRivers,Over +2.5,1.5700
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,totals,2.5,BetRivers,Under +2.5,2.3000
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,totals,2.5,BetMGM,Over +2.5,1.6100
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,totals,2.5,BetMGM,Under +2.5,2.1500
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,totals,2.5,MyBookie.ag,Over +2.5,1.6400
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,totals,2.5,MyBookie.ag,Under +2.5,2.1700
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,totals,3.0,LowVig.ag,Over +3,2.0600
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,totals,3.0,LowVig.ag,Under +3,1.7100
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,totals,3.0,BetOnline.ag,Over +3,2.0600
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,totals,3.0,BetOnline.ag,Under +3,1.7100
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,totals,3.0,BetUS,Over +3,2.1000
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,totals,3.0,BetUS,Under +3,1.7100
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,totals,3.0,Bovada,Over +3,2.0200
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,totals,3.0,Bovada,Under +3,1.8200
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,spreads,-0.5,MyBookie.ag,Bragantino-SP -0.5,1.5800
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,spreads,0.5,MyBookie.ag,Fluminense +0.5,2.2900
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,spreads,-1.0,LowVig.ag,Bragantino-SP -1,2.0000
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,spreads,1.0,LowVig.ag,Fluminense +1,1.8200
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,spreads,-1.0,BetOnline.ag,Bragantino-SP -1,2.0000
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,spreads,1.0,BetOnline.ag,Fluminense +1,1.8200
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,spreads,-1.0,BetUS,Bragantino-SP -1,1.9100
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,spreads,1.0,BetUS,Fluminense +1,1.8300
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,spreads,-1.0,Bovada,Bragantino-SP -1,2.0200
+2026-12-02T12:04:38+00:00,165493c8f1e4f0499e1e4ce2586cdd08,Bragantino-SP vs Fluminense,spreads,1.0,Bovada,Fluminense +1,1.8200
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,BetRivers,Chapecoense,19.0000
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,BetRivers,Flamengo,1.0700
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,BetRivers,Draw,10.0000
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,BetMGM,Chapecoense,21.0000
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,BetMGM,Flamengo,1.1000
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,BetMGM,Draw,11.5000
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,MyBookie.ag,Chapecoense,20.7500
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,MyBookie.ag,Flamengo,1.0800
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,MyBookie.ag,Draw,11.2500
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,LowVig.ag,Chapecoense,22.0000
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,LowVig.ag,Flamengo,1.0800
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,LowVig.ag,Draw,13.0000
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,BetOnline.ag,Chapecoense,22.0000
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,BetOnline.ag,Flamengo,1.0800
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,BetOnline.ag,Draw,13.0000
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,DraftKings,Chapecoense,21.0000
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,DraftKings,Flamengo,1.0700
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,DraftKings,Draw,13.0000
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,FanDuel,Chapecoense,20.0000
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,FanDuel,Flamengo,1.0700
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,FanDuel,Draw,12.0000
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,BetUS,Chapecoense,23.0800
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,BetUS,Flamengo,1.0700
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,BetUS,Draw,14.3700
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,Bovada,Chapecoense,21.0000
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,Bovada,Flamengo,1.0700
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,h2h,,Bovada,Draw,12.0000
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,totals,4.5,BetRivers,Over +4.5,2.2000
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,totals,4.5,BetRivers,Under +4.5,1.6200
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,totals,4.5,BetMGM,Over +4.5,2.1500
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,totals,4.5,BetMGM,Under +4.5,1.6100
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,totals,4.5,MyBookie.ag,Over +4.5,2.2000
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,totals,4.5,MyBookie.ag,Under +4.5,1.6200
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,totals,4.0,LowVig.ag,Over +4,1.8800
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,totals,4.0,LowVig.ag,Under +4,1.9000
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,totals,4.0,BetOnline.ag,Over +4,1.8800
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,totals,4.0,BetOnline.ag,Under +4,1.9000
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,totals,4.0,BetUS,Over +4,1.8800
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,totals,4.0,BetUS,Under +4,1.8700
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,totals,4.0,Bovada,Over +4,1.8700
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,totals,4.0,Bovada,Under +4,1.9500
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,spreads,2.5,MyBookie.ag,Chapecoense +2.5,2.1000
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,spreads,-2.5,MyBookie.ag,Flamengo -2.5,1.6800
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,spreads,3.0,LowVig.ag,Chapecoense +3,1.7700
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,spreads,-3.0,LowVig.ag,Flamengo -3,2.0600
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,spreads,3.0,BetOnline.ag,Chapecoense +3,1.7700
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,spreads,-3.0,BetOnline.ag,Flamengo -3,2.0600
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,spreads,3.0,BetUS,Chapecoense +3,1.7700
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,spreads,-3.0,BetUS,Flamengo -3,2.0000
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,spreads,2.75,Bovada,Chapecoense +2.75,1.9800
+2026-12-02T12:04:38+00:00,b7cfd6b3b43668980874ccc787032ae2,Flamengo vs Chapecoense,spreads,-2.75,Bovada,Flamengo -2.75,1.8500
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,BetRivers,Corinthians,1.6700
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,BetRivers,Remo,4.9000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,BetRivers,Draw,3.4000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,BetMGM,Corinthians,1.7400
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,BetMGM,Remo,4.8000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,BetMGM,Draw,3.6000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,MyBookie.ag,Corinthians,1.7100
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,MyBookie.ag,Remo,4.9000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,MyBookie.ag,Draw,3.7000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,LowVig.ag,Corinthians,1.7500
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,LowVig.ag,Remo,4.9000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,LowVig.ag,Draw,3.5000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,BetOnline.ag,Corinthians,1.7500
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,BetOnline.ag,Remo,4.9000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,BetOnline.ag,Draw,3.5000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,DraftKings,Corinthians,1.7700
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,DraftKings,Remo,4.7000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,DraftKings,Draw,3.5000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,FanDuel,Corinthians,1.7400
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,FanDuel,Remo,4.7000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,FanDuel,Draw,3.5000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,BetUS,Corinthians,1.7100
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,BetUS,Remo,5.0000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,BetUS,Draw,3.4000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,Bovada,Corinthians,1.7600
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,Bovada,Remo,4.7000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,h2h,,Bovada,Draw,3.5000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,totals,2.5,BetRivers,Over +2.5,1.9300
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,totals,2.5,BetRivers,Under +2.5,1.8100
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,totals,2.5,BetMGM,Over +2.5,2.0000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,totals,2.5,BetMGM,Under +2.5,1.7100
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,totals,2.5,MyBookie.ag,Over +2.5,2.0400
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,totals,2.5,MyBookie.ag,Under +2.5,1.7200
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,totals,2.5,LowVig.ag,Over +2.5,2.1000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,totals,2.5,LowVig.ag,Under +2.5,1.7000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,totals,2.5,BetOnline.ag,Over +2.5,2.1000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,totals,2.5,BetOnline.ag,Under +2.5,1.7000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,totals,2.5,BetUS,Over +2.5,2.1500
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,totals,2.5,BetUS,Under +2.5,1.6900
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,totals,2.5,Bovada,Over +2.5,2.1100
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,totals,2.5,Bovada,Under +2.5,1.7600
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,spreads,-0.5,MyBookie.ag,Corinthians -0.5,1.6800
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,spreads,0.5,MyBookie.ag,Remo +0.5,2.1000
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,spreads,-0.5,LowVig.ag,Corinthians -0.5,1.7500
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,spreads,0.5,LowVig.ag,Remo +0.5,2.0800
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,spreads,-0.5,BetOnline.ag,Corinthians -0.5,1.7500
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,spreads,0.5,BetOnline.ag,Remo +0.5,2.0800
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,spreads,-0.75,Bovada,Corinthians -0.75,1.9800
+2026-12-02T12:04:38+00:00,6e655b12fa409ea135d7e114cd7aec55,Remo vs Corinthians,spreads,0.75,Bovada,Remo +0.75,1.8500
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,BetRivers,Coritiba,2.1400
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,BetRivers,Palmeiras,2.8800
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,BetRivers,Draw,3.5000
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,BetMGM,Coritiba,2.2500
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,BetMGM,Palmeiras,2.9500
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,BetMGM,Draw,3.6000
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,MyBookie.ag,Coritiba,2.2800
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,MyBookie.ag,Palmeiras,2.9400
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,MyBookie.ag,Draw,3.5500
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,DraftKings,Coritiba,2.3500
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,DraftKings,Palmeiras,2.8000
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,DraftKings,Draw,3.6000
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,BetOnline.ag,Coritiba,2.3000
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,BetOnline.ag,Palmeiras,2.9000
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,BetOnline.ag,Draw,3.7000
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,LowVig.ag,Coritiba,2.3000
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,LowVig.ag,Palmeiras,2.9000
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,LowVig.ag,Draw,3.7000
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,FanDuel,Coritiba,2.3000
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,FanDuel,Palmeiras,2.9000
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,FanDuel,Draw,3.6000
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,BetUS,Coritiba,2.3000
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,BetUS,Palmeiras,2.9000
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,BetUS,Draw,3.6000
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,Bovada,Coritiba,2.3000
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,Bovada,Palmeiras,2.8500
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,h2h,,Bovada,Draw,3.5500
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,totals,2.5,BetRivers,Over +2.5,1.6000
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,totals,2.5,BetRivers,Under +2.5,2.2500
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,totals,2.5,BetMGM,Over +2.5,1.6200
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,totals,2.5,BetMGM,Under +2.5,2.1000
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,totals,2.5,MyBookie.ag,Over +2.5,1.6500
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,totals,2.5,MyBookie.ag,Under +2.5,2.1700
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,totals,3.0,BetOnline.ag,Over +3,2.0400
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,totals,3.0,BetOnline.ag,Under +3,1.7500
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,totals,3.0,LowVig.ag,Over +3,2.0400
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,totals,3.0,LowVig.ag,Under +3,1.7500
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,totals,3.0,BetUS,Over +3,2.0500
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,totals,3.0,BetUS,Under +3,1.7400
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,totals,3.0,Bovada,Over +3,2.0800
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,totals,3.0,Bovada,Under +3,1.7800
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,spreads,-0.5,MyBookie.ag,Coritiba -0.5,2.2200
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,spreads,0.5,MyBookie.ag,Palmeiras +0.5,1.6100
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,spreads,-0.5,BetOnline.ag,Coritiba -0.5,2.3000
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,spreads,0.5,BetOnline.ag,Palmeiras +0.5,1.6100
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,spreads,-0.5,LowVig.ag,Coritiba -0.5,2.3000
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,spreads,0.5,LowVig.ag,Palmeiras +0.5,1.6100
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,spreads,-0.5,BetUS,Coritiba -0.5,2.3500
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,spreads,0.5,BetUS,Palmeiras +0.5,1.6100
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,spreads,-0.25,Bovada,Coritiba -0.25,2.0200
+2026-12-02T12:04:38+00:00,2feedbf9bb8b37087910d1a2b6037955,Palmeiras vs Coritiba,spreads,0.25,Bovada,Palmeiras +0.25,1.8200
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,BetRivers,Cruzeiro,2.1200
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,BetRivers,Internacional,2.9000
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,BetRivers,Draw,3.5000
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,BetMGM,Cruzeiro,2.1000
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,BetMGM,Internacional,3.2000
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,BetMGM,Draw,3.7000
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,MyBookie.ag,Cruzeiro,2.1500
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,MyBookie.ag,Internacional,3.0800
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,MyBookie.ag,Draw,3.7000
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,BetOnline.ag,Cruzeiro,2.1000
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,BetOnline.ag,Internacional,3.2300
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,BetOnline.ag,Draw,3.7900
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,LowVig.ag,Cruzeiro,2.1000
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,LowVig.ag,Internacional,3.2300
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,LowVig.ag,Draw,3.7900
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,DraftKings,Cruzeiro,2.1500
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,DraftKings,Internacional,3.0500
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,DraftKings,Draw,3.8000
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,FanDuel,Cruzeiro,2.1000
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,FanDuel,Internacional,3.1000
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,FanDuel,Draw,3.7000
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,BetUS,Cruzeiro,2.1800
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,BetUS,Internacional,3.0800
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,BetUS,Draw,3.8600
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,Bovada,Cruzeiro,2.1000
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,Bovada,Internacional,3.0500
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,h2h,,Bovada,Draw,3.7000
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,totals,2.5,BetRivers,Over +2.5,1.5700
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,totals,2.5,BetRivers,Under +2.5,2.3000
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,totals,3.5,BetMGM,Over +3.5,2.2500
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,totals,3.5,BetMGM,Under +3.5,1.5700
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,totals,3.5,MyBookie.ag,Over +3.5,2.2800
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,totals,3.5,MyBookie.ag,Under +3.5,1.5800
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,totals,3.0,BetOnline.ag,Over +3,1.8800
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,totals,3.0,BetOnline.ag,Under +3,1.9000
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,totals,3.0,LowVig.ag,Over +3,1.8800
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,totals,3.0,LowVig.ag,Under +3,1.9000
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,totals,3.0,BetUS,Over +3,1.8700
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,totals,3.0,BetUS,Under +3,1.8700
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,totals,3.0,Bovada,Over +3,1.9100
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,totals,3.0,Bovada,Under +3,1.9100
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,spreads,-0.5,MyBookie.ag,Cruzeiro -0.5,2.1000
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,spreads,0.5,MyBookie.ag,Internacional +0.5,1.6800
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,spreads,-0.5,BetOnline.ag,Cruzeiro -0.5,2.1000
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,spreads,0.5,BetOnline.ag,Internacional +0.5,1.7400
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,spreads,-0.5,LowVig.ag,Cruzeiro -0.5,2.1000
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,spreads,0.5,LowVig.ag,Internacional +0.5,1.7400
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,spreads,-0.25,Bovada,Cruzeiro -0.25,1.8700
+2026-12-02T12:04:38+00:00,cc7fce6d5621c8f33842c205d48da2ae,Cruzeiro vs Internacional,spreads,0.25,Bovada,Internacional +0.25,1.9500
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,BetRivers,Grêmio,1.8500
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,BetRivers,Mirassol,3.7500
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,BetRivers,Draw,3.4000
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,BetMGM,Grêmio,1.8500
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,BetMGM,Mirassol,4.2000
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,BetMGM,Draw,3.5000
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,LowVig.ag,Grêmio,1.8300
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,LowVig.ag,Mirassol,4.4500
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,LowVig.ag,Draw,3.6000
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,BetOnline.ag,Grêmio,1.8300
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,BetOnline.ag,Mirassol,4.4500
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,BetOnline.ag,Draw,3.6000
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,DraftKings,Grêmio,1.8300
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,DraftKings,Mirassol,4.2000
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,DraftKings,Draw,3.5500
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,FanDuel,Grêmio,1.7700
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,FanDuel,Mirassol,4.3000
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,FanDuel,Draw,3.5000
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,BetUS,Grêmio,1.8100
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,BetUS,Mirassol,4.3300
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,BetUS,Draw,3.5000
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,Bovada,Grêmio,1.8200
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,Bovada,Mirassol,4.3000
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,h2h,,Bovada,Draw,3.5000
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,totals,2.5,BetRivers,Over +2.5,1.9100
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,totals,2.5,BetRivers,Under +2.5,1.8300
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,totals,2.5,BetMGM,Over +2.5,2.0000
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,totals,2.5,BetMGM,Under +2.5,1.6900
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,totals,2.5,LowVig.ag,Over +2.5,2.0400
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,totals,2.5,LowVig.ag,Under +2.5,1.7500
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,totals,2.5,BetOnline.ag,Over +2.5,2.0400
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,totals,2.5,BetOnline.ag,Under +2.5,1.7500
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,totals,2.5,BetUS,Over +2.5,2.0500
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,totals,2.5,BetUS,Under +2.5,1.7400
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,totals,2.5,Bovada,Over +2.5,2.1000
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,totals,2.5,Bovada,Under +2.5,1.7700
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,spreads,-0.5,LowVig.ag,Grêmio -0.5,1.8300
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,spreads,0.5,LowVig.ag,Mirassol +0.5,1.9900
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,spreads,-0.5,BetOnline.ag,Grêmio -0.5,1.8300
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,spreads,0.5,BetOnline.ag,Mirassol +0.5,1.9900
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,spreads,-0.5,BetUS,Grêmio -0.5,1.8300
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,spreads,0.5,BetUS,Mirassol +0.5,1.9100
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,spreads,-0.5,Bovada,Grêmio -0.5,1.8200
+2026-12-02T12:04:38+00:00,6d6c976ccb5f9c3e83ca1d91fca1ac17,Grêmio vs Mirassol,spreads,0.5,Bovada,Mirassol +0.5,2.0200
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,BetRivers,Vasco da Gama,1.4300
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,BetRivers,Vitoria,6.0000
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,BetRivers,Draw,4.4000
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,BetMGM,Vasco da Gama,1.4800
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,BetMGM,Vitoria,6.2500
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,BetMGM,Draw,4.6000
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,MyBookie.ag,Vasco da Gama,1.4600
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,MyBookie.ag,Vitoria,6.4000
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,MyBookie.ag,Draw,4.6000
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,LowVig.ag,Vasco da Gama,1.4700
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,LowVig.ag,Vitoria,6.5100
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,LowVig.ag,Draw,4.5900
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,BetOnline.ag,Vasco da Gama,1.4700
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,BetOnline.ag,Vitoria,6.5100
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,BetOnline.ag,Draw,4.5900
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,DraftKings,Vasco da Gama,1.4500
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,DraftKings,Vitoria,6.5000
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,DraftKings,Draw,4.6000
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,FanDuel,Vasco da Gama,1.4200
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,FanDuel,Vitoria,6.5000
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,FanDuel,Draw,4.7000
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,BetUS,Vasco da Gama,1.4200
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,BetUS,Vitoria,7.0000
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,BetUS,Draw,4.5000
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,Bovada,Vasco da Gama,1.4600
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,Bovada,Vitoria,6.2500
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,h2h,,Bovada,Draw,4.4000
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,totals,2.5,BetRivers,Over +2.5,1.6000
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,totals,2.5,BetRivers,Under +2.5,2.2500
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,totals,2.5,BetMGM,Over +2.5,1.6200
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,totals,2.5,BetMGM,Under +2.5,2.1500
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,totals,2.5,MyBookie.ag,Over +2.5,1.6400
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,totals,2.5,MyBookie.ag,Under +2.5,2.1800
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,totals,3.0,LowVig.ag,Over +3,2.1000
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,totals,3.0,LowVig.ag,Under +3,1.7000
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,totals,3.0,BetOnline.ag,Over +3,2.1000
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,totals,3.0,BetOnline.ag,Under +3,1.7000
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,totals,3.0,BetUS,Over +3,2.1000
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,totals,3.0,BetUS,Under +3,1.7100
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,totals,3.0,Bovada,Over +3,2.1500
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,totals,3.0,Bovada,Under +3,1.7100
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,spreads,-1.5,MyBookie.ag,Vasco da Gama -1.5,2.1900
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,spreads,1.5,MyBookie.ag,Vitoria +1.5,1.6300
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,spreads,-1.0,LowVig.ag,Vasco da Gama -1,1.7500
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,spreads,1.0,LowVig.ag,Vitoria +1,2.0800
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,spreads,-1.0,BetOnline.ag,Vasco da Gama -1,1.7500
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,spreads,1.0,BetOnline.ag,Vitoria +1,2.0800
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,spreads,-1.0,BetUS,Vasco da Gama -1,1.7400
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,spreads,1.0,BetUS,Vitoria +1,2.0500
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,spreads,-1.25,Bovada,Vasco da Gama -1.25,2.0200
+2026-12-02T12:04:38+00:00,f4e844987778d578b937092566e91229,Vasco da Gama vs Vitoria,spreads,1.25,Bovada,Vitoria +1.25,1.8200
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,BetMGM,Aberdeen,5.2500
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,BetMGM,Hearts,1.5300
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,BetMGM,Draw,4.6000
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,FanDuel,Aberdeen,5.7000
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,FanDuel,Hearts,1.4800
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,FanDuel,Draw,4.4000
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,BetRivers,Aberdeen,5.1000
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,BetRivers,Hearts,1.4800
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,BetRivers,Draw,4.2000
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,LowVig.ag,Aberdeen,5.2000
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,LowVig.ag,Hearts,1.5300
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,LowVig.ag,Draw,4.5000
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,BetOnline.ag,Aberdeen,5.2000
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,BetOnline.ag,Hearts,1.5300
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,BetOnline.ag,Draw,4.5000
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,BetUS,Aberdeen,5.7500
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,BetUS,Hearts,1.4900
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,BetUS,Draw,4.2000
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,Bovada,Aberdeen,5.1500
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,Bovada,Hearts,1.5100
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,Bovada,Draw,4.4500
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,DraftKings,Aberdeen,5.2500
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,DraftKings,Hearts,1.5400
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,h2h,,DraftKings,Draw,4.5000
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,totals,3.5,BetMGM,Over +3.5,2.1500
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,totals,3.5,BetMGM,Under +3.5,1.6100
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,totals,3.5,BetRivers,Over +3.5,2.2500
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,totals,3.5,BetRivers,Under +3.5,1.5700
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,totals,3.25,LowVig.ag,Over +3.25,1.9300
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,totals,3.25,LowVig.ag,Under +3.25,1.8300
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,totals,3.25,BetOnline.ag,Over +3.25,1.9300
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,totals,3.25,BetOnline.ag,Under +3.25,1.8300
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,totals,3.25,BetUS,Over +3.25,1.9100
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,totals,3.25,BetUS,Under +3.25,1.8300
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,totals,3.25,Bovada,Over +3.25,1.9100
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,totals,3.25,Bovada,Under +3.25,1.8300
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,spreads,1.0,LowVig.ag,Aberdeen +1,1.9400
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,spreads,-1.0,LowVig.ag,Hearts -1,1.8300
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,spreads,1.0,BetOnline.ag,Aberdeen +1,1.9400
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,spreads,-1.0,BetOnline.ag,Hearts -1,1.8300
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,spreads,1.0,BetUS,Aberdeen +1,1.9100
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,spreads,-1.0,BetUS,Hearts -1,1.8300
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,spreads,1.0,Bovada,Aberdeen +1,1.9300
+2026-12-02T12:04:38+00:00,cbb3c0c95270a50d3d52f67257c45ca1,Hearts vs Aberdeen,spreads,-1.0,Bovada,Hearts -1,1.8200
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,FanDuel,Celtic,1.3100
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,FanDuel,Dundee FC,8.0000
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,FanDuel,Draw,5.5000
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,BetMGM,Celtic,1.3600
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,BetMGM,Dundee FC,6.7500
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,BetMGM,Draw,5.0000
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,BetRivers,Celtic,1.3300
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,BetRivers,Dundee FC,7.0000
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,BetRivers,Draw,4.7000
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,LowVig.ag,Celtic,1.3600
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,LowVig.ag,Dundee FC,7.2000
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,LowVig.ag,Draw,5.1000
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,BetOnline.ag,Celtic,1.3600
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,BetOnline.ag,Dundee FC,7.2000
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,BetOnline.ag,Draw,5.1000
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,BetUS,Celtic,1.3500
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,BetUS,Dundee FC,7.0000
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,BetUS,Draw,5.2500
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,Bovada,Celtic,1.3400
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,Bovada,Dundee FC,7.2500
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,Bovada,Draw,5.1000
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,DraftKings,Celtic,1.3600
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,DraftKings,Dundee FC,7.5000
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,h2h,,DraftKings,Draw,5.2500
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,totals,3.5,BetMGM,Over +3.5,2.2500
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,totals,3.5,BetMGM,Under +3.5,1.5700
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,totals,3.5,BetRivers,Over +3.5,2.1000
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,totals,3.5,BetRivers,Under +3.5,1.6700
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,totals,3.0,LowVig.ag,Over +3,1.8800
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,totals,3.0,LowVig.ag,Under +3,1.8800
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,totals,3.0,BetOnline.ag,Over +3,1.8800
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,totals,3.0,BetOnline.ag,Under +3,1.8800
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,totals,3.5,BetUS,Over +3.5,2.1500
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,totals,3.5,BetUS,Under +3.5,1.6900
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,totals,3.0,Bovada,Over +3,1.8000
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,totals,3.0,Bovada,Under +3,1.9500
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,spreads,-1.5,LowVig.ag,Celtic -1.5,1.9600
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,spreads,1.5,LowVig.ag,Dundee FC +1.5,1.8100
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,spreads,-1.5,BetOnline.ag,Celtic -1.5,1.9600
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,spreads,1.5,BetOnline.ag,Dundee FC +1.5,1.8100
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,spreads,-1.5,BetUS,Celtic -1.5,1.9100
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,spreads,1.5,BetUS,Dundee FC +1.5,1.8300
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,spreads,-1.5,Bovada,Celtic -1.5,1.9800
+2026-12-02T12:04:38+00:00,3c67cd0664aafabdbc26a8b8d82fd467,Dundee FC vs Celtic,spreads,1.5,Bovada,Dundee FC +1.5,1.7800
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,BetMGM,Dundee United,8.7500
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,BetMGM,Rangers,1.2500
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,BetMGM,Draw,6.7500
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,FanDuel,Dundee United,9.5000
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,FanDuel,Rangers,1.2100
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,FanDuel,Draw,6.5000
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,BetRivers,Dundee United,10.0000
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,BetRivers,Rangers,1.1900
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,BetRivers,Draw,6.1000
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,BetOnline.ag,Dundee United,8.4000
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,BetOnline.ag,Rangers,1.2500
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,BetOnline.ag,Draw,6.4000
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,LowVig.ag,Dundee United,8.4000
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,LowVig.ag,Rangers,1.2500
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,LowVig.ag,Draw,6.4000
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,DraftKings,Dundee United,9.0000
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,DraftKings,Rangers,1.2600
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,DraftKings,Draw,6.5000
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,Bovada,Dundee United,8.7500
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,Bovada,Rangers,1.2400
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,Bovada,Draw,6.2500
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,BetUS,Dundee United,8.7500
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,BetUS,Rangers,1.2400
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,h2h,,BetUS,Draw,6.2500
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,totals,3.5,BetMGM,Over +3.5,1.7400
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,totals,3.5,BetMGM,Under +3.5,1.9300
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,totals,3.5,BetRivers,Over +3.5,1.7400
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,totals,3.5,BetRivers,Under +3.5,2.0000
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,totals,3.75,BetOnline.ag,Over +3.75,1.9600
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,totals,3.75,BetOnline.ag,Under +3.75,1.8000
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,totals,3.75,LowVig.ag,Over +3.75,1.9600
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,totals,3.75,LowVig.ag,Under +3.75,1.8000
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,totals,3.75,Bovada,Over +3.75,1.9800
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,totals,3.75,Bovada,Under +3.75,1.7800
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,totals,3.75,BetUS,Over +3.75,1.9800
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,totals,3.75,BetUS,Under +3.75,1.7800
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,spreads,1.75,BetOnline.ag,Dundee United +1.75,1.9500
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,spreads,-1.75,BetOnline.ag,Rangers -1.75,1.8300
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,spreads,1.75,LowVig.ag,Dundee United +1.75,1.9500
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,spreads,-1.75,LowVig.ag,Rangers -1.75,1.8300
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,spreads,1.75,Bovada,Dundee United +1.75,1.9300
+2026-12-02T12:04:38+00:00,2c868cbc5ef5fabd6638a2dc7a6793ad,Rangers vs Dundee United,spreads,-1.75,Bovada,Rangers -1.75,1.8200
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,BetMGM,Falkirk F.C.,2.3500
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,BetMGM,Motherwell,2.8000
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,BetMGM,Draw,3.4000
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,FanDuel,Falkirk F.C.,2.4000
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,FanDuel,Motherwell,2.8500
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,FanDuel,Draw,3.4000
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,BetRivers,Falkirk F.C.,2.3300
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,BetRivers,Motherwell,2.6000
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,BetRivers,Draw,3.3500
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,LowVig.ag,Falkirk F.C.,2.4000
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,LowVig.ag,Motherwell,2.8200
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,LowVig.ag,Draw,3.4500
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,BetOnline.ag,Falkirk F.C.,2.4000
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,BetOnline.ag,Motherwell,2.8200
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,BetOnline.ag,Draw,3.4500
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,DraftKings,Falkirk F.C.,2.4000
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,DraftKings,Motherwell,2.8000
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,DraftKings,Draw,3.5500
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,Bovada,Falkirk F.C.,2.3200
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,Bovada,Motherwell,2.8000
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,Bovada,Draw,3.4000
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,BetUS,Falkirk F.C.,2.3200
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,BetUS,Motherwell,2.8000
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,h2h,,BetUS,Draw,3.4000
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,totals,2.5,BetMGM,Over +2.5,1.7400
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,totals,2.5,BetMGM,Under +2.5,1.9800
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,totals,2.5,BetRivers,Over +2.5,1.7000
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,totals,2.5,BetRivers,Under +2.5,2.0600
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,totals,2.5,LowVig.ag,Over +2.5,1.7800
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,totals,2.5,LowVig.ag,Under +2.5,1.9900
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,totals,2.5,BetOnline.ag,Over +2.5,1.7800
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,totals,2.5,BetOnline.ag,Under +2.5,1.9900
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,totals,2.75,Bovada,Over +2.75,1.9800
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,totals,2.75,Bovada,Under +2.75,1.7800
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,totals,2.5,BetUS,Over +2.5,1.7700
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,totals,2.5,BetUS,Under +2.5,2.0000
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,spreads,0.0,LowVig.ag,Falkirk F.C. +0,1.7300
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,spreads,0.0,LowVig.ag,Motherwell +0,2.0600
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,spreads,0.0,BetOnline.ag,Falkirk F.C. +0,1.7300
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,spreads,0.0,BetOnline.ag,Motherwell +0,2.0600
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,spreads,-0.25,Bovada,Falkirk F.C. -0.25,2.0200
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,spreads,0.25,Bovada,Motherwell +0.25,1.7600
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,spreads,0.0,BetUS,Falkirk F.C. +0,1.8000
+2026-12-02T12:04:38+00:00,6bbd6c8baf615e39ee6c6479013f362c,Falkirk F.C. vs Motherwell,spreads,0.0,BetUS,Motherwell +0,1.9500
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,BetMGM,Hibernian,2.2500
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,BetMGM,Kilmarnock,2.8800
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,BetMGM,Draw,3.5000
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,FanDuel,Hibernian,2.2000
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,FanDuel,Kilmarnock,3.1000
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,FanDuel,Draw,3.5000
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,BetRivers,Hibernian,2.0500
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,BetRivers,Kilmarnock,3.0000
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,BetRivers,Draw,3.5000
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,LowVig.ag,Hibernian,2.1800
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,LowVig.ag,Kilmarnock,3.0500
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,LowVig.ag,Draw,3.5500
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,BetOnline.ag,Hibernian,2.1800
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,BetOnline.ag,Kilmarnock,3.0500
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,BetOnline.ag,Draw,3.5500
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,DraftKings,Hibernian,2.2000
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,DraftKings,Kilmarnock,3.0500
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,DraftKings,Draw,3.6500
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,Bovada,Hibernian,2.1300
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,Bovada,Kilmarnock,3.0000
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,Bovada,Draw,3.5000
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,BetUS,Hibernian,2.1300
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,BetUS,Kilmarnock,3.0000
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,h2h,,BetUS,Draw,3.5000
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,totals,2.5,BetMGM,Over +2.5,1.6100
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,totals,2.5,BetMGM,Under +2.5,2.2000
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,totals,2.5,BetRivers,Over +2.5,1.5400
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,totals,2.5,BetRivers,Under +2.5,2.3500
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,totals,2.75,LowVig.ag,Over +2.75,1.7800
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,totals,2.75,LowVig.ag,Under +2.75,1.9900
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,totals,2.75,BetOnline.ag,Over +2.75,1.7800
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,totals,2.75,BetOnline.ag,Under +2.75,1.9900
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,totals,3.0,Bovada,Over +3,1.9500
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,totals,3.0,Bovada,Under +3,1.8000
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,totals,2.75,BetUS,Over +2.75,1.7700
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,totals,2.75,BetUS,Under +2.75,2.0000
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,spreads,-0.25,Bovada,Hibernian -0.25,1.8700
+2026-12-02T12:04:38+00:00,c73d88d24c0f7e5dd9cae7ab6ec9867a,Kilmarnock vs Hibernian,spreads,0.25,Bovada,Kilmarnock +0.25,1.8700
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,BetMGM,St Johnstone,1.9500
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,BetMGM,St Mirren,3.5000
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,BetMGM,Draw,3.6000
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,FanDuel,St Johnstone,1.9100
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,FanDuel,St Mirren,3.7000
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,FanDuel,Draw,3.7000
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,BetRivers,St Johnstone,1.9700
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,BetRivers,St Mirren,3.2000
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,BetRivers,Draw,3.3500
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,LowVig.ag,St Johnstone,1.9500
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,LowVig.ag,St Mirren,3.6000
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,LowVig.ag,Draw,3.6500
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,BetOnline.ag,St Johnstone,1.9500
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,BetOnline.ag,St Mirren,3.6000
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,BetOnline.ag,Draw,3.6500
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,DraftKings,St Johnstone,1.9500
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,DraftKings,St Mirren,3.5500
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,DraftKings,Draw,3.7500
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,Bovada,St Johnstone,1.9000
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,Bovada,St Mirren,3.5500
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,Bovada,Draw,3.6000
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,BetUS,St Johnstone,1.9000
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,BetUS,St Mirren,3.5500
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,h2h,,BetUS,Draw,3.6000
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,totals,2.5,BetMGM,Over +2.5,1.6900
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,totals,2.5,BetMGM,Under +2.5,2.0000
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,totals,2.5,BetRivers,Over +2.5,1.7100
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,totals,2.5,BetRivers,Under +2.5,2.0400
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,totals,2.75,LowVig.ag,Over +2.75,1.9000
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,totals,2.75,LowVig.ag,Under +2.75,1.8500
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,totals,2.75,BetOnline.ag,Over +2.75,1.9000
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,totals,2.75,BetOnline.ag,Under +2.75,1.8500
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,totals,2.75,Bovada,Over +2.75,1.8700
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,totals,2.75,Bovada,Under +2.75,1.8700
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,totals,2.75,BetUS,Over +2.75,1.8700
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,totals,2.75,BetUS,Under +2.75,1.8700
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,spreads,-0.5,LowVig.ag,St Johnstone -0.5,1.9100
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,spreads,0.5,LowVig.ag,St Mirren +0.5,1.8600
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,spreads,-0.5,BetOnline.ag,St Johnstone -0.5,1.9100
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,spreads,0.5,BetOnline.ag,St Mirren +0.5,1.8600
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,spreads,-0.5,Bovada,St Johnstone -0.5,1.8900
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,spreads,0.5,Bovada,St Mirren +0.5,1.8500
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,spreads,-0.5,BetUS,St Johnstone -0.5,1.8900
+2026-12-02T12:04:38+00:00,df0d05d99ce3261396e40d8c8a8968f3,St Johnstone vs St Mirren,spreads,0.5,BetUS,St Mirren +0.5,1.8500
+2026-12-02T12:04:38+00:00,a320d0d3ffd249666c5920aa8e9a8c1a,1. FC Kaiserslautern vs SC Freiburg,h2h,,BetMGM,1. FC Kaiserslautern,4.3300
+2026-12-02T12:04:38+00:00,a320d0d3ffd249666c5920aa8e9a8c1a,1. FC Kaiserslautern vs SC Freiburg,h2h,,BetMGM,SC Freiburg,1.7700
+2026-12-02T12:04:38+00:00,a320d0d3ffd249666c5920aa8e9a8c1a,1. FC Kaiserslautern vs SC Freiburg,h2h,,BetMGM,Draw,3.7500
+2026-12-02T12:04:38+00:00,a320d0d3ffd249666c5920aa8e9a8c1a,1. FC Kaiserslautern vs SC Freiburg,totals,2.5,BetMGM,Over +2.5,1.7400
+2026-12-02T12:04:38+00:00,a320d0d3ffd249666c5920aa8e9a8c1a,1. FC Kaiserslautern vs SC Freiburg,totals,2.5,BetMGM,Under +2.5,1.9500
+2026-12-02T12:04:38+00:00,0ae48d3e3c8b8418a16ce740bea526a8,Bayer Leverkusen vs RB Leipzig,h2h,,BetMGM,Bayer Leverkusen,1.8700
+2026-12-02T12:04:38+00:00,0ae48d3e3c8b8418a16ce740bea526a8,Bayer Leverkusen vs RB Leipzig,h2h,,BetMGM,RB Leipzig,3.4000
+2026-12-02T12:04:38+00:00,0ae48d3e3c8b8418a16ce740bea526a8,Bayer Leverkusen vs RB Leipzig,h2h,,BetMGM,Draw,4.3300
+2026-12-02T12:04:38+00:00,0ae48d3e3c8b8418a16ce740bea526a8,Bayer Leverkusen vs RB Leipzig,totals,3.5,BetMGM,Over +3.5,1.6900
+2026-12-02T12:04:38+00:00,0ae48d3e3c8b8418a16ce740bea526a8,Bayer Leverkusen vs RB Leipzig,totals,3.5,BetMGM,Under +3.5,2.0000
+2026-12-02T12:04:38+00:00,c4512e2fdfb536f21ecd25d2fb23b8df,VfL Bochum vs Augsburg,h2h,,BetMGM,Augsburg,2.1000
+2026-12-02T12:04:38+00:00,c4512e2fdfb536f21ecd25d2fb23b8df,VfL Bochum vs Augsburg,h2h,,BetMGM,VfL Bochum,3.2000
+2026-12-02T12:04:38+00:00,c4512e2fdfb536f21ecd25d2fb23b8df,VfL Bochum vs Augsburg,h2h,,BetMGM,Draw,3.7500
+2026-12-02T12:04:38+00:00,c4512e2fdfb536f21ecd25d2fb23b8df,VfL Bochum vs Augsburg,totals,3.5,BetMGM,Over +3.5,2.2000
+2026-12-02T12:04:38+00:00,c4512e2fdfb536f21ecd25d2fb23b8df,VfL Bochum vs Augsburg,totals,3.5,BetMGM,Under +3.5,1.5700
+2026-12-02T12:04:38+00:00,1ddfef2420de06d39d39b6a5112d63da,Eintracht Frankfurt vs Borussia Dortmund,h2h,,BetMGM,Borussia Dortmund,2.0500
+2026-12-02T12:04:38+00:00,1ddfef2420de06d39d39b6a5112d63da,Eintracht Frankfurt vs Borussia Dortmund,h2h,,BetMGM,Eintracht Frankfurt,3.2000
+2026-12-02T12:04:38+00:00,1ddfef2420de06d39d39b6a5112d63da,Eintracht Frankfurt vs Borussia Dortmund,h2h,,BetMGM,Draw,3.8000
+2026-12-02T12:04:38+00:00,1ddfef2420de06d39d39b6a5112d63da,Eintracht Frankfurt vs Borussia Dortmund,totals,3.5,BetMGM,Over +3.5,2.0000
+2026-12-02T12:04:38+00:00,1ddfef2420de06d39d39b6a5112d63da,Eintracht Frankfurt vs Borussia Dortmund,totals,3.5,BetMGM,Under +3.5,1.6900
