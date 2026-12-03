@@ -1,41 +1,20 @@
 {
-  "generado": "2026-12-02T12:04:38.273265+00:00",
+  "generado": "2026-12-03T16:10:47.745545+00:00",
   "resumen": {
-    "n": 1,
-    "ev_promedio": 0.024558446883401697,
-    "exposicion": 0.012790857751771717,
-    "por_deporte": {
-      "futbol": 1
-    }
+    "n": 0,
+    "ev_promedio": 0.0,
+    "exposicion": 0.0,
+    "por_deporte": {}
   },
   "avisos": [
-    "modelo futbol: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-02 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x74185864baa0>, 'Connection to api.clubelo.com timed out. (connect timeout=25)')) (sigue el detector de mercado)",
-    "créditos: 30/500 del mes (esta corrida gastó 21)"
+    "momios americanfootball_nfl: Cuota agotada en The Odds API. Espera al proximo ciclo o sube de plan.",
+    "momios soccer_mexico_ligamx: Cuota agotada en The Odds API. Espera al proximo ciclo o sube de plan.",
+    "momios soccer_epl: Cuota agotada en The Odds API. Espera al proximo ciclo o sube de plan.",
+    "momios soccer_sweden_allsvenskan: Cuota agotada en The Odds API. Espera al proximo ciclo o sube de plan.",
+    "créditos: 30/500 del mes (esta corrida gastó 12)"
   ],
-  "eventos": 34,
-  "jugadas": [
-    {
-      "deporte": "futbol",
-      "liga": "La Liga - Spain",
-      "evento": "Real Sociedad vs Real Madrid",
-      "inicio": "2026-12-02T18:00:00Z",
-      "mercado": "Ganador",
-      "seleccion": "Real Madrid",
-      "casa": "BetMGM",
-      "momio_dec": 1.48,
-      "momio_am": "-208",
-      "p_justa": 0.6923,
-      "p_modelo": null,
-      "ev": 0.0246,
-      "ev_modelo": null,
-      "stake_pct": 1.279,
-      "n_casas": 6,
-      "fuente": "mercado",
-      "momio_minimo_dec": 1.473,
-      "momio_minimo_am": "-211",
-      "momio_empate_am": "-225"
-    }
-  ],
+  "eventos": 0,
+  "jugadas": [],
   "movimientos": [],
   "arbitrajes": [],
   "middles": []
