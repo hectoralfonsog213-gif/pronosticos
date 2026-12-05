@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04T21:44:57.140575+00:00",
+  "generado": "2026-12-05T21:39:25.075841+00:00",
   "resumen": {
     "n": 0,
     "ev_promedio": 0.0,
@@ -7,11 +7,14 @@
     "por_deporte": {}
   },
   "avisos": [
-    "12 liga(s) pospuestas por presupuesto (470 créditos para el resto del mes)",
-    "modelo futbol: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-04 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x7866e7933200>, 'Connection to api.clubelo.com timed out. (connect timeout=25)')) (sigue el detector de mercado)",
-    "créditos: 51/500 del mes (esta corrida gastó 21)"
+    "10 liga(s) pospuestas por presupuesto (449 créditos para el resto del mes)",
+    "momios soccer_mexico_ligamx: Cuota agotada en The Odds API. Espera al proximo ciclo o sube de plan.",
+    "momios soccer_epl: Cuota agotada en The Odds API. Espera al proximo ciclo o sube de plan.",
+    "momios soccer_usa_mls: Cuota agotada en The Odds API. Espera al proximo ciclo o sube de plan.",
+    "modelo futbol: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-05 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x7d194e87deb0>, 'Connection to api.clubelo.com timed out. (connect timeout=25)')) (sigue el detector de mercado)",
+    "créditos: 63/500 del mes (esta corrida gastó 21)"
   ],
-  "eventos": 25,
+  "eventos": 6,
   "jugadas": [],
   "movimientos": [],
   "arbitrajes": [],
