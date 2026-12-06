@@ -1,1 +1,21 @@
-{}
+{
+  "Guadalajara vs Monterrey|Ganador|Guadalajara|BetUS": {
+    "visto": "2026-12-06T21:34:36+00:00",
+    "deporte": "futbol",
+    "liga": "Liga MX",
+    "evento": "Guadalajara vs Monterrey",
+    "inicio": "2026-12-07T02:07:00Z",
+    "mercado": "Ganador",
+    "seleccion": "Guadalajara",
+    "casa": "BetUS",
+    "momio_dec": 1.91,
+    "p_justa": 0.5386806280825446,
+    "p_modelo": null,
+    "ev": 0.02887999963766008,
+    "ev_modelo": null,
+    "stake": 0.007934065834522,
+    "n_casas": 7,
+    "fuente": "mercado",
+    "ev_minimo": 0.02
+  }
+}
