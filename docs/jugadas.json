@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-11T06:53:15.084135+00:00",
+  "generado": "2026-12-12T06:51:24.949488+00:00",
   "resumen": {
     "n": 0,
     "ev_promedio": 0.0,
@@ -7,13 +7,41 @@
     "por_deporte": {}
   },
   "avisos": [
-    "6 liga(s) pospuestas por presupuesto (395 créditos para el resto del mes)",
-    "modelo futbol: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-11 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x701d3af07b30>, 'Connection to api.clubelo.com timed out. (connect timeout=25)')) (sigue el detector de mercado)",
-    "créditos: 129/500 del mes (esta corrida gastó 24)"
+    "16 liga(s) pospuestas por presupuesto (371 créditos para el resto del mes)",
+    "modelo futbol: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-12 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x71e978f7b680>, 'Connection to api.clubelo.com timed out. (connect timeout=25)')) (sigue el detector de mercado)",
+    "créditos: 153/500 del mes (esta corrida gastó 24)"
   ],
-  "eventos": 8,
+  "eventos": 26,
   "jugadas": [],
   "movimientos": [],
-  "arbitrajes": [],
+  "arbitrajes": [
+    {
+      "evento": "Rosario Central vs River Plate",
+      "liga": "Primera División - Argentina",
+      "inicio": "2026-12-12T22:00:00Z",
+      "mercado": "h2h",
+      "margen": 0.0059,
+      "patas": [
+        {
+          "seleccion": "River Plate",
+          "casa": "BetOnline.ag",
+          "momio_dec": 2.69,
+          "reparto": 0.374
+        },
+        {
+          "seleccion": "Rosario Central",
+          "casa": "Bovada",
+          "momio_dec": 3.15,
+          "reparto": 0.3193
+        },
+        {
+          "seleccion": "Draw",
+          "casa": "BetOnline.ag",
+          "momio_dec": 3.28,
+          "reparto": 0.3067
+        }
+      ]
+    }
+  ],
   "middles": []
 }
