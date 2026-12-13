@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-12T06:51:24.949488+00:00",
+  "generado": "2026-12-13T05:27:01.320547+00:00",
   "resumen": {
     "n": 0,
     "ev_promedio": 0.0,
@@ -7,41 +7,18 @@
     "por_deporte": {}
   },
   "avisos": [
-    "16 liga(s) pospuestas por presupuesto (371 créditos para el resto del mes)",
-    "modelo futbol: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-12 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x71e978f7b680>, 'Connection to api.clubelo.com timed out. (connect timeout=25)')) (sigue el detector de mercado)",
-    "créditos: 153/500 del mes (esta corrida gastó 24)"
+    "7 liga(s) pospuestas por presupuesto (347 créditos para el resto del mes)",
+    "momios americanfootball_nfl: Cuota agotada en The Odds API. Espera al proximo ciclo o sube de plan.",
+    "momios soccer_epl: Cuota agotada en The Odds API. Espera al proximo ciclo o sube de plan.",
+    "momios soccer_spain_la_liga: Cuota agotada en The Odds API. Espera al proximo ciclo o sube de plan.",
+    "momios soccer_italy_serie_a: Cuota agotada en The Odds API. Espera al proximo ciclo o sube de plan.",
+    "momios soccer_france_ligue_one: Cuota agotada en The Odds API. Espera al proximo ciclo o sube de plan.",
+    "modelo futbol: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-13 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x751b6baff3e0>, 'Connection to api.clubelo.com timed out. (connect timeout=25)')) (sigue el detector de mercado)",
+    "créditos: 159/500 del mes (esta corrida gastó 21)"
   ],
-  "eventos": 26,
+  "eventos": 7,
   "jugadas": [],
   "movimientos": [],
-  "arbitrajes": [
-    {
-      "evento": "Rosario Central vs River Plate",
-      "liga": "Primera División - Argentina",
-      "inicio": "2026-12-12T22:00:00Z",
-      "mercado": "h2h",
-      "margen": 0.0059,
-      "patas": [
-        {
-          "seleccion": "River Plate",
-          "casa": "BetOnline.ag",
-          "momio_dec": 2.69,
-          "reparto": 0.374
-        },
-        {
-          "seleccion": "Rosario Central",
-          "casa": "Bovada",
-          "momio_dec": 3.15,
-          "reparto": 0.3193
-        },
-        {
-          "seleccion": "Draw",
-          "casa": "BetOnline.ag",
-          "momio_dec": 3.28,
-          "reparto": 0.3067
-        }
-      ]
-    }
-  ],
+  "arbitrajes": [],
   "middles": []
 }
