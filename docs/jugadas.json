@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T21:58:37.553475+00:00",
+  "generado": "2026-12-17T18:46:08.334691+00:00",
   "resumen": {
     "n": 0,
     "ev_promedio": 0.0,
@@ -7,10 +7,10 @@
     "por_deporte": {}
   },
   "avisos": [
-    "ningún partido en ventana: esta corrida no gastó créditos",
-    "créditos: 186/500 del mes (esta corrida gastó 0)"
+    "modelo futbol: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-17 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x7c29111d8b30>, 'Connection to api.clubelo.com timed out. (connect timeout=25)')) (sigue el detector de mercado)",
+    "créditos: 201/500 del mes (esta corrida gastó 15)"
   ],
-  "eventos": 0,
+  "eventos": 22,
   "jugadas": [],
   "movimientos": [],
   "arbitrajes": [],
