@@ -1,20 +1,20 @@
 {
-  "Bayern Munich vs Werder Bremen|Ganador|Bayern Munich|BetUS": {
-    "visto": "2026-12-18T18:31:39+00:00",
+  "Ascoli vs Modena|Total|Over +2.5|Bovada": {
+    "visto": "2026-12-19T17:59:06+00:00",
     "deporte": "futbol",
-    "liga": "Bundesliga - Germany",
-    "evento": "Bayern Munich vs Werder Bremen",
-    "inicio": "2026-12-18T19:30:00Z",
-    "mercado": "Ganador",
-    "seleccion": "Bayern Munich",
-    "casa": "BetUS",
-    "momio_dec": 1.34,
-    "p_justa": 0.7734878136012734,
+    "liga": "Serie B - Italy",
+    "evento": "Ascoli vs Modena",
+    "inicio": "2026-12-19T18:30:00Z",
+    "mercado": "Total",
+    "seleccion": "Over +2.5",
+    "casa": "Bovada",
+    "momio_dec": 1.83,
+    "p_justa": 0.5601196918062928,
     "p_modelo": null,
-    "ev": 0.03647367022570647,
+    "ev": 0.025019036005516027,
     "ev_modelo": null,
-    "stake": 0.02,
-    "n_casas": 8,
+    "stake": 0.007535854218528923,
+    "n_casas": 5,
     "fuente": "mercado",
     "ev_minimo": 0.02
   }

@@ -1,71 +1,43 @@
 {
-  "generado": "2026-12-18T18:31:39.168847+00:00",
+  "generado": "2026-12-19T17:59:06.797882+00:00",
   "resumen": {
     "n": 1,
-    "ev_promedio": 0.03647367022570647,
-    "exposicion": 0.02,
+    "ev_promedio": 0.025019036005516027,
+    "exposicion": 0.007535854218528923,
     "por_deporte": {
       "futbol": 1
     }
   },
   "avisos": [
-    "4 liga(s) pospuestas por presupuesto (299 créditos para el resto del mes)",
-    "modelo futbol: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-18 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x7f4ffeb38fb0>, 'Connection to api.clubelo.com timed out. (connect timeout=25)')) (sigue el detector de mercado)",
-    "créditos: 228/500 del mes (esta corrida gastó 27)"
+    "4 liga(s) pospuestas por presupuesto (272 créditos para el resto del mes)",
+    "modelo futbol: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-19 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x7f03bf7b5010>, 'Connection to api.clubelo.com timed out. (connect timeout=25)')) (sigue el detector de mercado)",
+    "créditos: 255/500 del mes (esta corrida gastó 27)"
   ],
   "eventos": 14,
   "jugadas": [
     {
       "deporte": "futbol",
-      "liga": "Bundesliga - Germany",
-      "evento": "Bayern Munich vs Werder Bremen",
-      "inicio": "2026-12-18T19:30:00Z",
-      "mercado": "Ganador",
-      "seleccion": "Bayern Munich",
-      "casa": "BetUS",
-      "momio_dec": 1.34,
-      "momio_am": "-294",
-      "p_justa": 0.7735,
+      "liga": "Serie B - Italy",
+      "evento": "Ascoli vs Modena",
+      "inicio": "2026-12-19T18:30:00Z",
+      "mercado": "Total",
+      "seleccion": "Over +2.5",
+      "casa": "Bovada",
+      "momio_dec": 1.83,
+      "momio_am": "-120",
+      "p_justa": 0.5601,
       "p_modelo": null,
-      "ev": 0.0365,
+      "ev": 0.025,
       "ev_modelo": null,
-      "stake_pct": 2.0,
-      "n_casas": 8,
+      "stake_pct": 0.754,
+      "n_casas": 5,
       "fuente": "mercado",
-      "momio_minimo_dec": 1.319,
-      "momio_minimo_am": "-314",
-      "momio_empate_am": "-341"
+      "momio_minimo_dec": 1.821,
+      "momio_minimo_am": "-122",
+      "momio_empate_am": "-127"
     }
   ],
   "movimientos": [],
-  "arbitrajes": [
-    {
-      "evento": "Bayern Munich vs Werder Bremen",
-      "liga": "Bundesliga - Germany",
-      "inicio": "2026-12-18T19:30:00Z",
-      "mercado": "h2h",
-      "margen": 0.0078,
-      "patas": [
-        {
-          "seleccion": "Bayern Munich",
-          "casa": "BetUS",
-          "momio_dec": 1.34,
-          "reparto": 0.7521
-        },
-        {
-          "seleccion": "Werder Bremen",
-          "casa": "BetOnline.ag",
-          "momio_dec": 10.0,
-          "reparto": 0.1008
-        },
-        {
-          "seleccion": "Draw",
-          "casa": "BetOnline.ag",
-          "momio_dec": 6.85,
-          "reparto": 0.1471
-        }
-      ]
-    }
-  ],
+  "arbitrajes": [],
   "middles": []
 }
