@@ -1,43 +1,41 @@
 {
-  "generado": "2026-12-19T17:59:06.797882+00:00",
+  "generado": "2026-12-20T18:04:28.437595+00:00",
   "resumen": {
-    "n": 1,
-    "ev_promedio": 0.025019036005516027,
-    "exposicion": 0.007535854218528923,
-    "por_deporte": {
-      "futbol": 1
-    }
+    "n": 0,
+    "ev_promedio": 0.0,
+    "exposicion": 0.0,
+    "por_deporte": {}
   },
   "avisos": [
-    "4 liga(s) pospuestas por presupuesto (272 créditos para el resto del mes)",
-    "modelo futbol: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-19 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x7f03bf7b5010>, 'Connection to api.clubelo.com timed out. (connect timeout=25)')) (sigue el detector de mercado)",
-    "créditos: 255/500 del mes (esta corrida gastó 27)"
+    "2 liga(s) pospuestas por presupuesto (245 créditos para el resto del mes)",
+    "modelo futbol: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-20 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x7fb9cff12db0>, 'Connection to api.clubelo.com timed out. (connect timeout=25)')) (sigue el detector de mercado)",
+    "créditos: 279/500 del mes (esta corrida gastó 24)"
   ],
-  "eventos": 14,
-  "jugadas": [
-    {
-      "deporte": "futbol",
-      "liga": "Serie B - Italy",
-      "evento": "Ascoli vs Modena",
-      "inicio": "2026-12-19T18:30:00Z",
-      "mercado": "Total",
-      "seleccion": "Over +2.5",
-      "casa": "Bovada",
-      "momio_dec": 1.83,
-      "momio_am": "-120",
-      "p_justa": 0.5601,
-      "p_modelo": null,
-      "ev": 0.025,
-      "ev_modelo": null,
-      "stake_pct": 0.754,
-      "n_casas": 5,
-      "fuente": "mercado",
-      "momio_minimo_dec": 1.821,
-      "momio_minimo_am": "-122",
-      "momio_empate_am": "-127"
-    }
-  ],
+  "eventos": 11,
+  "jugadas": [],
   "movimientos": [],
   "arbitrajes": [],
-  "middles": []
+  "middles": [
+    {
+      "evento": "Arizona Cardinals vs New York Jets",
+      "liga": "NFL",
+      "inicio": "2026-12-20T21:05:00Z",
+      "mercado": "totals",
+      "ventana": "total entre 42.5 y 43.5",
+      "ancho": 1.0,
+      "pata_a": {
+        "seleccion": "Over +42.5",
+        "casa": "DraftKings",
+        "momio_dec": 1.85
+      },
+      "pata_b": {
+        "seleccion": "Under +43.5",
+        "casa": "BetRivers",
+        "momio_dec": 1.93
+      },
+      "ganancia": 0.89,
+      "perdida": -0.035,
+      "prob_necesaria": 0.0378
+    }
+  ]
 }
