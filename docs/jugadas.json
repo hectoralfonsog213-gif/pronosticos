@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T20:06:09.219427+00:00",
+  "generado": "2026-12-23T19:44:41.944825+00:00",
   "resumen": {
     "n": 0,
     "ev_promedio": 0.0,
@@ -7,8 +7,8 @@
     "por_deporte": {}
   },
   "avisos": [
-    "momios soccer_portugal_primeira_liga: Cuota agotada en The Odds API. Espera al proximo ciclo o sube de plan.",
-    "créditos: 282/500 del mes (esta corrida gastó 3)"
+    "ningún partido en ventana: esta corrida no gastó créditos",
+    "créditos: 282/500 del mes (esta corrida gastó 0)"
   ],
   "eventos": 0,
   "jugadas": [],
