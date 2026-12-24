@@ -1,0 +1,55 @@
+ts,evento_id,evento,mercado,punto,casa,seleccion,decimal
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,h2h,,DraftKings,Houston Texans,1.3300
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,h2h,,DraftKings,Philadelphia Eagles,3.4400
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,h2h,,FanDuel,Houston Texans,1.3100
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,h2h,,FanDuel,Philadelphia Eagles,3.6000
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,h2h,,BetMGM,Houston Texans,1.3400
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,h2h,,BetMGM,Philadelphia Eagles,3.4000
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,h2h,,MyBookie.ag,Houston Texans,1.3400
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,h2h,,MyBookie.ag,Philadelphia Eagles,3.3800
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,h2h,,BetUS,Houston Texans,1.3400
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,h2h,,BetUS,Philadelphia Eagles,3.4000
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,h2h,,LowVig.ag,Houston Texans,1.3400
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,h2h,,LowVig.ag,Philadelphia Eagles,3.4100
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,h2h,,BetOnline.ag,Houston Texans,1.3400
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,h2h,,BetOnline.ag,Philadelphia Eagles,3.4100
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,h2h,,BetRivers,Houston Texans,1.3000
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,h2h,,BetRivers,Philadelphia Eagles,3.5500
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,h2h,,Bovada,Houston Texans,1.3300
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,h2h,,Bovada,Philadelphia Eagles,3.5000
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,spreads,-6.5,DraftKings,Houston Texans -6.5,1.9300
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,spreads,6.5,DraftKings,Philadelphia Eagles +6.5,1.9000
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,spreads,-6.5,FanDuel,Houston Texans -6.5,1.9100
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,spreads,6.5,FanDuel,Philadelphia Eagles +6.5,1.9100
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,spreads,-6.5,BetMGM,Houston Texans -6.5,1.9500
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,spreads,6.5,BetMGM,Philadelphia Eagles +6.5,1.8900
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,spreads,-6.5,MyBookie.ag,Houston Texans -6.5,1.9100
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,spreads,6.5,MyBookie.ag,Philadelphia Eagles +6.5,1.9100
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,spreads,-6.5,BetUS,Houston Texans -6.5,1.9100
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,spreads,6.5,BetUS,Philadelphia Eagles +6.5,1.9100
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,spreads,-6.5,LowVig.ag,Houston Texans -6.5,1.9700
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,spreads,6.5,LowVig.ag,Philadelphia Eagles +6.5,1.9300
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,spreads,-6.5,BetOnline.ag,Houston Texans -6.5,1.9300
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,spreads,6.5,BetOnline.ag,Philadelphia Eagles +6.5,1.8900
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,spreads,-6.5,BetRivers,Houston Texans -6.5,1.8800
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,spreads,6.5,BetRivers,Philadelphia Eagles +6.5,1.9300
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,spreads,-6.5,Bovada,Houston Texans -6.5,1.9100
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,spreads,6.5,Bovada,Philadelphia Eagles +6.5,1.9100
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,totals,35.5,DraftKings,Over +35.5,1.8700
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,totals,35.5,DraftKings,Under +35.5,1.9600
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,totals,35.5,FanDuel,Over +35.5,1.8900
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,totals,35.5,FanDuel,Under +35.5,1.9300
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,totals,36.0,BetMGM,Over +36,1.9500
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,totals,36.0,BetMGM,Under +36,1.8900
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,totals,35.5,MyBookie.ag,Over +35.5,1.9100
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,totals,35.5,MyBookie.ag,Under +35.5,1.9100
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,totals,36.0,BetUS,Over +36,1.9100
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,totals,36.0,BetUS,Under +36,1.9100
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,totals,35.5,LowVig.ag,Over +35.5,1.8900
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,totals,35.5,LowVig.ag,Under +35.5,1.9700
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,totals,35.5,BetOnline.ag,Over +35.5,1.8800
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,totals,35.5,BetOnline.ag,Under +35.5,1.9400
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,totals,35.5,BetRivers,Over +35.5,1.8900
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,totals,35.5,BetRivers,Under +35.5,1.9200
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,totals,36.0,Bovada,Over +36,1.9500
+2026-12-24T19:43:43+00:00,3f226ec5402c6ec4d84a59be80c2fa67,Philadelphia Eagles vs Houston Texans,totals,36.0,Bovada,Under +36,1.8700
