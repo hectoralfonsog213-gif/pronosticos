@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24T19:43:43.660313+00:00",
+  "generado": "2026-12-25T19:30:05.837491+00:00",
   "resumen": {
     "n": 0,
     "ev_promedio": 0.0,
@@ -7,11 +7,97 @@
     "por_deporte": {}
   },
   "avisos": [
-    "créditos: 285/500 del mes (esta corrida gastó 3)"
+    "modelo futbol: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-25 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x7f705ac80650>, 'Connection to api.clubelo.com timed out. (connect timeout=25)')) (sigue el detector de mercado)",
+    "créditos: 300/500 del mes (esta corrida gastó 15)"
   ],
-  "eventos": 1,
+  "eventos": 7,
   "jugadas": [],
   "movimientos": [],
   "arbitrajes": [],
-  "middles": []
+  "middles": [
+    {
+      "evento": "Denver Broncos vs Buffalo Bills",
+      "liga": "NFL",
+      "inicio": "2026-12-25T21:30:00Z",
+      "mercado": "totals",
+      "ventana": "total entre 52.5 y 53.5",
+      "ancho": 1.0,
+      "pata_a": {
+        "seleccion": "Over +52.5",
+        "casa": "BetRivers",
+        "momio_dec": 1.89
+      },
+      "pata_b": {
+        "seleccion": "Under +53.5",
+        "casa": "BetMGM",
+        "momio_dec": 1.91
+      },
+      "ganancia": 0.9,
+      "perdida": -0.045,
+      "prob_necesaria": 0.0476
+    },
+    {
+      "evento": "Seattle Seahawks vs Los Angeles Rams",
+      "liga": "NFL",
+      "inicio": "2026-12-26T01:15:00Z",
+      "mercado": "totals",
+      "ventana": "total entre 37.5 y 38.5",
+      "ancho": 1.0,
+      "pata_a": {
+        "seleccion": "Over +37.5",
+        "casa": "DraftKings",
+        "momio_dec": 1.87
+      },
+      "pata_b": {
+        "seleccion": "Under +38.5",
+        "casa": "BetRivers",
+        "momio_dec": 1.91
+      },
+      "ganancia": 0.89,
+      "perdida": -0.045,
+      "prob_necesaria": 0.0481
+    },
+    {
+      "evento": "Denver Broncos vs Buffalo Bills",
+      "liga": "NFL",
+      "inicio": "2026-12-25T21:30:00Z",
+      "mercado": "totals",
+      "ventana": "total entre 52.5 y 53.5",
+      "ancho": 1.0,
+      "pata_a": {
+        "seleccion": "Over +52.5",
+        "casa": "FanDuel",
+        "momio_dec": 1.83
+      },
+      "pata_b": {
+        "seleccion": "Under +53.5",
+        "casa": "BetMGM",
+        "momio_dec": 1.91
+      },
+      "ganancia": 0.87,
+      "perdida": -0.045,
+      "prob_necesaria": 0.0492
+    },
+    {
+      "evento": "Denver Broncos vs Buffalo Bills",
+      "liga": "NFL",
+      "inicio": "2026-12-25T21:30:00Z",
+      "mercado": "totals",
+      "ventana": "total entre 52.5 y 53.5",
+      "ancho": 1.0,
+      "pata_a": {
+        "seleccion": "Over +52.5",
+        "casa": "BetRivers",
+        "momio_dec": 1.89
+      },
+      "pata_b": {
+        "seleccion": "Under +53.5",
+        "casa": "DraftKings",
+        "momio_dec": 1.88
+      },
+      "ganancia": 0.885,
+      "perdida": -0.055,
+      "prob_necesaria": 0.0585
+    }
+  ]
 }
