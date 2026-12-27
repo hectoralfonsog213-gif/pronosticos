@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T18:33:32.622005+00:00",
+  "generado": "2026-12-27T18:39:09.838400+00:00",
   "resumen": {
     "n": 0,
     "ev_promedio": 0.0,
@@ -7,76 +7,55 @@
     "por_deporte": {}
   },
   "avisos": [
-    "modelo futbol: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-26 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x7f5b2dd5cef0>, 'Connection to api.clubelo.com timed out. (connect timeout=25)')) (sigue el detector de mercado)",
-    "créditos: 315/500 del mes (esta corrida gastó 15)"
+    "modelo futbol: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-27 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x7fb8cd984320>, 'Connection to api.clubelo.com timed out. (connect timeout=25)')) (sigue el detector de mercado)",
+    "créditos: 324/500 del mes (esta corrida gastó 9)"
   ],
-  "eventos": 7,
+  "eventos": 5,
   "jugadas": [],
   "movimientos": [],
   "arbitrajes": [],
   "middles": [
     {
-      "evento": "Minnesota Vikings vs Washington Commanders",
+      "evento": "Las Vegas Raiders vs Tennessee Titans",
       "liga": "NFL",
-      "inicio": "2026-12-27T01:00:00Z",
+      "inicio": "2026-12-27T21:05:00Z",
       "mercado": "totals",
-      "ventana": "total entre 41.5 y 42.5",
+      "ventana": "total entre 51.5 y 52.5",
       "ancho": 1.0,
       "pata_a": {
-        "seleccion": "Over +41.5",
-        "casa": "BetMGM",
-        "momio_dec": 1.93
+        "seleccion": "Over +51.5",
+        "casa": "BetRivers",
+        "momio_dec": 1.91
       },
       "pata_b": {
-        "seleccion": "Under +42.5",
-        "casa": "BetRivers",
-        "momio_dec": 1.95
-      },
-      "ganancia": 0.94,
-      "perdida": -0.025,
-      "prob_necesaria": 0.0259
-    },
-    {
-      "evento": "Minnesota Vikings vs Washington Commanders",
-      "liga": "NFL",
-      "inicio": "2026-12-27T01:00:00Z",
-      "mercado": "totals",
-      "ventana": "total entre 41.5 y 42.5",
-      "ancho": 1.0,
-      "pata_a": {
-        "seleccion": "Over +41.5",
+        "seleccion": "Under +52.5",
         "casa": "DraftKings",
         "momio_dec": 1.87
       },
-      "pata_b": {
-        "seleccion": "Under +42.5",
-        "casa": "BetRivers",
-        "momio_dec": 1.95
-      },
-      "ganancia": 0.91,
-      "perdida": -0.025,
-      "prob_necesaria": 0.0267
+      "ganancia": 0.89,
+      "perdida": -0.045,
+      "prob_necesaria": 0.0481
     },
     {
-      "evento": "Minnesota Vikings vs Washington Commanders",
+      "evento": "Las Vegas Raiders vs Tennessee Titans",
       "liga": "NFL",
-      "inicio": "2026-12-27T01:00:00Z",
+      "inicio": "2026-12-27T21:05:00Z",
       "mercado": "totals",
-      "ventana": "total entre 41.5 y 42.5",
+      "ventana": "total entre 51.5 y 52.5",
       "ancho": 1.0,
       "pata_a": {
-        "seleccion": "Over +41.5",
-        "casa": "BetMGM",
-        "momio_dec": 1.93
+        "seleccion": "Over +51.5",
+        "casa": "Bovada",
+        "momio_dec": 1.89
       },
       "pata_b": {
-        "seleccion": "Under +42.5",
-        "casa": "FanDuel",
+        "seleccion": "Under +52.5",
+        "casa": "DraftKings",
         "momio_dec": 1.87
       },
-      "ganancia": 0.9,
-      "perdida": -0.035,
-      "prob_necesaria": 0.0374
+      "ganancia": 0.88,
+      "perdida": -0.055,
+      "prob_necesaria": 0.0588
     }
   ]
 }
